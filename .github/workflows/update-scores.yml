@@ -19,7 +19,15 @@ jobs:
         env:
           CRICKET_API_KEY: ${{ secrets.CRICKET_API_KEY }}
         run: |
-          curl -sS "https://api.cricapi.com/v1/currentMatches?apikey=${CRICKET_API_KEY}&offset=0" -o raw_scores.json
+          curl -fsSL \
+            --retry 3 \
+            --retry-delay 5 \
+            --retry-max-time 30 \
+            --retry-all-errors \
+            --max-time 15 \
+            "https://api.cricapi.com/v1/currentMatches?apikey=${CRICKET_API_KEY}&offset=0" \
+            -o raw_scores.json
+          python3 -m json.tool raw_scores.json > /dev/null
           python3 -c '
           import json, datetime
           with open("raw_scores.json", "r", encoding="utf-8") as f:
