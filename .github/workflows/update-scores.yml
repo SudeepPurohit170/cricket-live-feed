@@ -1,9 +1,9 @@
 name: Update Live Cricket Scores
 
 on:
-  workflow_dispatch: # Triggered reliably by cron-job.org every 20 mins
+  workflow_dispatch: # Triggered reliably by cron-job.org every 1 hour
   schedule:
-    - cron: '*/20 * * * *' # Backup GitHub schedule every 20 mins
+    - cron: '0 * * * *' # Backup GitHub schedule every 1 hour
 
 concurrency:
   group: update-cricket-scores
@@ -21,28 +21,8 @@ jobs:
 
       - name: Fetch live cricket data from CricketData API
         env:
-          CRICKET_API_KEY: ${{ secrets.CRICKET_API_KEY }}
-        run: |
-          curl -fsSL \
-            --retry 3 \
-            --retry-delay 5 \
-            --retry-max-time 30 \
-            --retry-all-errors \
-            --max-time 15 \
-            "https://api.cricapi.com/v1/currentMatches?apikey=${CRICKET_API_KEY}&offset=0" \
-            -o raw_scores.json
-          python3 -m json.tool raw_scores.json > /dev/null
-          python3 -c '
-          import json, datetime
-          with open("raw_scores.json", "r", encoding="utf-8") as f:
-              data = json.load(f)
-          if data.get("status") != "success":
-              raise SystemExit(f"API error: {data}")
-          data["last_updated_utc"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-          with open("scores.json", "w", encoding="utf-8") as f:
-              json.dump(data, f, separators=(",", ":"))
-          '
-          rm -f raw_scores.json
+          CRICAPI_KEY: ${{ secrets.CRICAPI_KEY }}
+        run: python3 fetch_scores.py
 
       - name: Commit and push scores.json if changed
         run: |
