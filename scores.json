@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-24T05:30:49.056919+00:00",
+  "last_updated_utc": "2026-12-24T06:30:40.371366+00:00",
   "total_matches": 47,
   "info": {
-    "hitsToday": 26,
+    "hitsToday": 28,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 14,
+    "server": 2,
     "offsetRows": 0,
     "totalRows": 17479,
-    "queryTime": 214.1177,
+    "queryTime": 254.6121,
     "s": 0,
     "cache": 0
   },
@@ -67,9 +67,9 @@
       ],
       "score": [
         {
-          "r": 131,
-          "w": 1,
-          "o": 23.5,
+          "r": 260,
+          "w": 2,
+          "o": 39.5,
           "inning": "Services Inning 1"
         }
       ],
@@ -106,9 +106,9 @@
       ],
       "score": [
         {
-          "r": 97,
-          "w": 4,
-          "o": 22,
+          "r": 162,
+          "w": 5,
+          "o": 34,
           "inning": "Hyderabad Inning 1"
         }
       ],
@@ -145,9 +145,9 @@
       ],
       "score": [
         {
-          "r": 103,
-          "w": 2,
-          "o": 18,
+          "r": 216,
+          "w": 4,
+          "o": 39.5,
           "inning": "Jharkhand Inning 1"
         }
       ],
@@ -184,9 +184,9 @@
       ],
       "score": [
         {
-          "r": 139,
-          "w": 0,
-          "o": 23,
+          "r": 220,
+          "w": 3,
+          "o": 43,
           "inning": "Tamil Nadu Inning 1"
         }
       ],
@@ -223,9 +223,9 @@
       ],
       "score": [
         {
-          "r": 100,
-          "w": 0,
-          "o": 19,
+          "r": 161,
+          "w": 2,
+          "o": 29,
           "inning": "Madhya Pradesh Inning 1"
         }
       ],
@@ -262,9 +262,9 @@
       ],
       "score": [
         {
-          "r": 77,
-          "w": 3,
-          "o": 17.3,
+          "r": 159,
+          "w": 4,
+          "o": 35,
           "inning": "andhra Inning 1"
         }
       ],
@@ -279,7 +279,7 @@
       "id": "7fb8ce4c-a695-4884-af5e-aff3b2851739",
       "name": "Uttarakhand vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Uttarakhand opt to bowl",
+      "status": "Innings Break",
       "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -301,9 +301,9 @@
       ],
       "score": [
         {
-          "r": 94,
-          "w": 4,
-          "o": 24,
+          "r": 151,
+          "w": 10,
+          "o": 41.5,
           "inning": "Bihar Inning 1"
         }
       ],
@@ -340,9 +340,9 @@
       ],
       "score": [
         {
-          "r": 151,
-          "w": 3,
-          "o": 24.3,
+          "r": 217,
+          "w": 6,
+          "o": 38,
           "inning": "jammu and kashmir Inning 1"
         }
       ],
@@ -357,7 +357,7 @@
       "id": "471ea8f1-8796-41d7-a5b3-04dabf06b9c6",
       "name": "Himachal Pradesh vs Rajasthan, Group C, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Rajasthan opt to bat",
+      "status": "Himachal Pradesh need 88 runs",
       "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -379,10 +379,16 @@
       ],
       "score": [
         {
-          "r": 112,
-          "w": 5,
-          "o": 22,
+          "r": 131,
+          "w": 10,
+          "o": 30,
           "inning": "rajasthan Inning 1"
+        },
+        {
+          "r": 44,
+          "w": 1,
+          "o": 4.2,
+          "inning": "Himachal Pradesh,Rajasthan Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -418,9 +424,9 @@
       ],
       "score": [
         {
-          "r": 173,
-          "w": 1,
-          "o": 26.4,
+          "r": 279,
+          "w": 3,
+          "o": 42,
           "inning": "Karnataka Inning 1"
         }
       ],
@@ -457,9 +463,9 @@
       ],
       "score": [
         {
-          "r": 107,
-          "w": 4,
-          "o": 25,
+          "r": 218,
+          "w": 7,
+          "o": 41,
           "inning": "uttar pradesh Inning 1"
         }
       ],
@@ -496,9 +502,9 @@
       ],
       "score": [
         {
-          "r": 162,
-          "w": 3,
-          "o": 23,
+          "r": 263,
+          "w": 5,
+          "o": 39,
           "inning": "Bengal Inning 1"
         }
       ],
@@ -535,9 +541,9 @@
       ],
       "score": [
         {
-          "r": 122,
-          "w": 2,
-          "o": 24,
+          "r": 234,
+          "w": 4,
+          "o": 40,
           "inning": "tripura Inning 1"
         }
       ],
@@ -574,9 +580,9 @@
       ],
       "score": [
         {
-          "r": 84,
-          "w": 2,
-          "o": 20.1,
+          "r": 190,
+          "w": 5,
+          "o": 38,
           "inning": "Punjab Inning 1"
         }
       ],
@@ -613,9 +619,9 @@
       ],
       "score": [
         {
-          "r": 127,
-          "w": 3,
-          "o": 24,
+          "r": 198,
+          "w": 4,
+          "o": 35.3,
           "inning": "goa Inning 1"
         }
       ],
@@ -652,9 +658,9 @@
       ],
       "score": [
         {
-          "r": 155,
+          "r": 263,
           "w": 3,
-          "o": 25,
+          "o": 38,
           "inning": "Delhi Inning 1"
         }
       ],
