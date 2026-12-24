@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-24T04:30:39.050893+00:00",
+  "last_updated_utc": "2026-12-24T05:30:49.056919+00:00",
   "total_matches": 47,
   "info": {
-    "hitsToday": 24,
+    "hitsToday": 26,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 17,
+    "server": 14,
     "offsetRows": 0,
     "totalRows": 17479,
-    "queryTime": 221.2498,
+    "queryTime": 214.1177,
     "s": 0,
     "cache": 0
   },
@@ -67,14 +67,14 @@
       ],
       "score": [
         {
-          "r": 49,
-          "w": 0,
-          "o": 8,
+          "r": 131,
+          "w": 1,
+          "o": 23.5,
           "inning": "Services Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -106,14 +106,14 @@
       ],
       "score": [
         {
-          "r": 63,
-          "w": 1,
-          "o": 11.4,
+          "r": 97,
+          "w": 4,
+          "o": 22,
           "inning": "Hyderabad Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -145,14 +145,14 @@
       ],
       "score": [
         {
-          "r": 67,
-          "w": 0,
-          "o": 11,
+          "r": 103,
+          "w": 2,
+          "o": 18,
           "inning": "Jharkhand Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -184,14 +184,14 @@
       ],
       "score": [
         {
-          "r": 65,
+          "r": 139,
           "w": 0,
-          "o": 11,
+          "o": 23,
           "inning": "Tamil Nadu Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -223,14 +223,14 @@
       ],
       "score": [
         {
-          "r": 57,
+          "r": 100,
           "w": 0,
-          "o": 10,
+          "o": 19,
           "inning": "Madhya Pradesh Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -262,14 +262,14 @@
       ],
       "score": [
         {
-          "r": 39,
-          "w": 1,
-          "o": 9,
+          "r": 77,
+          "w": 3,
+          "o": 17.3,
           "inning": "andhra Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -301,14 +301,14 @@
       ],
       "score": [
         {
-          "r": 41,
-          "w": 3,
-          "o": 11,
+          "r": 94,
+          "w": 4,
+          "o": 24,
           "inning": "Bihar Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -340,14 +340,14 @@
       ],
       "score": [
         {
-          "r": 3,
-          "w": 0,
-          "o": 2,
+          "r": 151,
+          "w": 3,
+          "o": 24.3,
           "inning": "jammu and kashmir Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -379,14 +379,14 @@
       ],
       "score": [
         {
-          "r": 8,
-          "w": 0,
-          "o": 2,
+          "r": 112,
+          "w": 5,
+          "o": 22,
           "inning": "rajasthan Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -418,14 +418,14 @@
       ],
       "score": [
         {
-          "r": 77,
+          "r": 173,
           "w": 1,
-          "o": 14,
+          "o": 26.4,
           "inning": "Karnataka Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -457,14 +457,14 @@
       ],
       "score": [
         {
-          "r": 56,
-          "w": 3,
-          "o": 14,
+          "r": 107,
+          "w": 4,
+          "o": 25,
           "inning": "uttar pradesh Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -496,14 +496,14 @@
       ],
       "score": [
         {
-          "r": 102,
-          "w": 1,
-          "o": 13,
+          "r": 162,
+          "w": 3,
+          "o": 23,
           "inning": "Bengal Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -535,14 +535,14 @@
       ],
       "score": [
         {
-          "r": 56,
-          "w": 1,
-          "o": 13,
+          "r": 122,
+          "w": 2,
+          "o": 24,
           "inning": "tripura Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -574,14 +574,14 @@
       ],
       "score": [
         {
-          "r": 33,
+          "r": 84,
           "w": 2,
-          "o": 10.2,
+          "o": 20.1,
           "inning": "Punjab Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -613,14 +613,14 @@
       ],
       "score": [
         {
-          "r": 60,
-          "w": 0,
-          "o": 9,
+          "r": 127,
+          "w": 3,
+          "o": 24,
           "inning": "goa Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -652,14 +652,14 @@
       ],
       "score": [
         {
-          "r": 42,
-          "w": 2,
-          "o": 6,
+          "r": 155,
+          "w": 3,
+          "o": 25,
           "inning": "Delhi Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
