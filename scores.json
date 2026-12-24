@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-24T07:30:40.049692+00:00",
+  "last_updated_utc": "2026-12-24T08:11:40.985311+00:00",
   "total_matches": 47,
   "info": {
-    "hitsToday": 30,
+    "hitsToday": 32,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 5,
+    "server": 25,
     "offsetRows": 0,
     "totalRows": 17479,
-    "queryTime": 232.6571,
+    "queryTime": 255.2098,
     "s": 0,
     "cache": 0
   },
@@ -45,7 +45,7 @@
       "id": "4acbb49d-5eee-4b43-9163-9448d5c89ca2",
       "name": "Services vs Haryana, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Haryana need 344 runs",
       "venue": "KSCA Cricket (2) Ground, Alur",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -71,6 +71,12 @@
           "w": 8,
           "o": 50,
           "inning": "Services Inning 1"
+        },
+        {
+          "r": 24,
+          "w": 0,
+          "o": 3,
+          "inning": "Haryana Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -84,7 +90,7 @@
       "id": "90368449-16bb-4a96-8532-c8ed3f8a2d25",
       "name": "Mumbai vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Mumbai need 203 runs",
       "venue": "KSCA Cricket Ground, Alur",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -110,6 +116,12 @@
           "w": 10,
           "o": 48.1,
           "inning": "Hyderabad Inning 1"
+        },
+        {
+          "r": 28,
+          "w": 1,
+          "o": 5,
+          "inning": "Mumbai Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -123,7 +135,7 @@
       "id": "3459d8f8-f378-4638-96b5-4edafdbb70f9",
       "name": "Gujarat vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Gujarat need 290 runs",
       "venue": "M. Chinnaswamy Stadium, Bengaluru",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -149,6 +161,12 @@
           "w": 8,
           "o": 50,
           "inning": "Jharkhand Inning 1"
+        },
+        {
+          "r": 21,
+          "w": 0,
+          "o": 3.4,
+          "inning": "Gujarat Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -162,7 +180,7 @@
       "id": "88832356-0dba-478f-8bf6-9996b0f0f9b4",
       "name": "Railways vs Tamil Nadu, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Railways need 254 runs",
       "venue": "Sanosara Cricket Ground B, Rajkot",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -188,6 +206,12 @@
           "w": 5,
           "o": 50,
           "inning": "Tamil Nadu Inning 1"
+        },
+        {
+          "r": 33,
+          "w": 1,
+          "o": 4.1,
+          "inning": "Railways Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -201,7 +225,7 @@
       "id": "eea90526-748a-4119-9c0d-bad2933507bb",
       "name": "Madhya Pradesh vs Baroda, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Baroda opt to bowl",
+      "status": "Baroda need 317 runs",
       "venue": "Sanosara Cricket Ground A, Rajkot",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -223,10 +247,16 @@
       ],
       "score": [
         {
-          "r": 301,
-          "w": 6,
-          "o": 48,
+          "r": 317,
+          "w": 9,
+          "o": 50,
           "inning": "Madhya Pradesh Inning 1"
+        },
+        {
+          "r": 1,
+          "w": 0,
+          "o": 1,
+          "inning": "Baroda Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -279,7 +309,7 @@
       "id": "7fb8ce4c-a695-4884-af5e-aff3b2851739",
       "name": "Uttarakhand vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Uttarakhand need 105 runs",
+      "status": "Uttarakhand need 82 runs",
       "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -307,9 +337,9 @@
           "inning": "Bihar Inning 1"
         },
         {
-          "r": 47,
+          "r": 70,
           "w": 0,
-          "o": 10,
+          "o": 16.2,
           "inning": "Uttarakhand Inning 1"
         }
       ],
@@ -324,7 +354,7 @@
       "id": "2fbd55fc-fcb8-4590-8bcc-1e843a40ee8d",
       "name": "Jammu and Kashmir vs Saurashtra, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Innings Break",
+      "status": "Saurashtra need 267 runs",
       "venue": "KSCA Cricket (3) Ground, Alur",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -350,6 +380,12 @@
           "w": 8,
           "o": 50,
           "inning": "jammu and kashmir Inning 1"
+        },
+        {
+          "r": 24,
+          "w": 0,
+          "o": 4.4,
+          "inning": "Jammu and Kashmir,Saurashtra Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -519,7 +555,7 @@
       "id": "35b51e0f-a059-4f88-a24f-38c1bf51c099",
       "name": "Punjab vs Chandigarh, Group C, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Chandigarh opt to bowl",
+      "status": "Chandigarh need 254 runs",
       "venue": "Narendra Modi Stadium A Ground, Ahmedabad",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -541,10 +577,16 @@
       ],
       "score": [
         {
-          "r": 268,
+          "r": 269,
           "w": 6,
-          "o": 49.5,
+          "o": 50,
           "inning": "Punjab Inning 1"
+        },
+        {
+          "r": 16,
+          "w": 1,
+          "o": 2.2,
+          "inning": "Chandigarh Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -597,7 +639,7 @@
       "id": "96b7445a-8e86-4e77-9963-ff0796e7ff59",
       "name": "Delhi vs Chhattisgarh, Group C, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Chhattisgarh opt to bowl",
+      "status": "Chhattisgarh need 352 runs",
       "venue": "Gujarat College Ground, Ahmedabad",
       "date": "2026-12-24",
       "dateTimeGMT": "2026-12-24T03:30:00",
@@ -623,6 +665,12 @@
           "w": 9,
           "o": 50,
           "inning": "Delhi Inning 1"
+        },
+        {
+          "r": 20,
+          "w": 0,
+          "o": 2,
+          "inning": "Chhattisgarh Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
