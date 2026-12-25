@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-25T02:30:37.474127+00:00",
+  "last_updated_utc": "2026-12-25T03:30:38.217706+00:00",
   "total_matches": 49,
   "info": {
-    "hitsToday": 20,
+    "hitsToday": 22,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 2,
+    "server": 18,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 30.9976,
+    "queryTime": 297.2539,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
@@ -35,6 +35,36 @@
         }
       ],
       "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "3894427f-b621-4fed-85d6-5c8ccb60258b",
+      "name": "Thailand vs Uzbekistan, 3rd T20I, Uzbekistan tour of Thailand, 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 25, 02:30 GMT",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "date": "2026-12-25",
+      "dateTimeGMT": "2026-12-25T02:30:00",
+      "teams": [
+        "Thailand",
+        "Uzbekistan"
+      ],
+      "teamInfo": [
+        {
+          "name": "Thailand",
+          "shortname": "THAI",
+          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
+        },
+        {
+          "name": "Uzbekistan",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -73,36 +103,6 @@
       ],
       "series_id": "cd958309-16e8-4643-b3c4-8e42b3a1c5c2",
       "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
-    },
-    {
-      "id": "3894427f-b621-4fed-85d6-5c8ccb60258b",
-      "name": "Thailand vs Uzbekistan, 3rd T20I, Uzbekistan tour of Thailand, 2026",
-      "matchType": "t20",
-      "status": "Match starts at Dec 25, 02:30 GMT",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "date": "2026-12-25",
-      "dateTimeGMT": "2026-12-25T02:30:00",
-      "teams": [
-        "Thailand",
-        "Uzbekistan"
-      ],
-      "teamInfo": [
-        {
-          "name": "Thailand",
-          "shortname": "THAI",
-          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
-        },
-        {
-          "name": "Uzbekistan",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
-      "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": false,
