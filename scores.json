@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-25T06:30:37.718157+00:00",
-  "total_matches": 48,
+  "last_updated_utc": "2026-12-25T07:30:40.401425+00:00",
+  "total_matches": 47,
   "info": {
-    "hitsToday": 28,
+    "hitsToday": 30,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 2,
+    "server": 20,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 373.7533,
+    "queryTime": 206.7126,
     "s": 0,
     "cache": 0
   },
@@ -45,7 +45,7 @@
       "id": "3894427f-b621-4fed-85d6-5c8ccb60258b",
       "name": "Thailand vs Uzbekistan, 3rd T20I, Uzbekistan tour of Thailand, 2026",
       "matchType": "t20",
-      "status": "Uzbekistan opt to bowl",
+      "status": "Uzbekistan need 92 runs in 42 balls",
       "venue": "Terdthai Cricket Ground, Bangkok",
       "date": "2026-12-25",
       "dateTimeGMT": "2026-12-25T02:30:00",
@@ -66,14 +66,58 @@
       ],
       "score": [
         {
-          "r": 30,
-          "w": 2,
-          "o": 6,
+          "r": 138,
+          "w": 7,
+          "o": 20,
           "inning": "Thailand Inning 1"
+        },
+        {
+          "r": 47,
+          "w": 3,
+          "o": 13,
+          "inning": "Uzbekistan Inning 1"
         }
       ],
       "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
       "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "c36c30e2-2dfe-49f2-9085-5b2deb8bee95",
+      "name": "Thailand vs Uzbekistan, 4th T20I, Uzbekistan tour of Thailand, 2026",
+      "matchType": "t20",
+      "status": "Uzbekistan opt to bat",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "date": "2026-12-25",
+      "dateTimeGMT": "2026-12-25T06:30:00",
+      "teams": [
+        "Thailand",
+        "Uzbekistan"
+      ],
+      "teamInfo": [
+        {
+          "name": "Thailand",
+          "shortname": "THAI",
+          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
+        },
+        {
+          "name": "Uzbekistan",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 41,
+          "w": 0,
+          "o": 7,
+          "inning": "uzbekistan Inning 1"
+        }
+      ],
+      "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
+      "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -111,36 +155,6 @@
       ],
       "series_id": "cd958309-16e8-4643-b3c4-8e42b3a1c5c2",
       "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
-    },
-    {
-      "id": "c36c30e2-2dfe-49f2-9085-5b2deb8bee95",
-      "name": "Thailand vs Uzbekistan, 4th T20I, Uzbekistan tour of Thailand, 2026",
-      "matchType": "t20",
-      "status": "Match starts at Dec 25, 06:30 GMT",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "date": "2026-12-25",
-      "dateTimeGMT": "2026-12-25T06:30:00",
-      "teams": [
-        "Thailand",
-        "Uzbekistan"
-      ],
-      "teamInfo": [
-        {
-          "name": "Thailand",
-          "shortname": "THAI",
-          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
-        },
-        {
-          "name": "Uzbekistan",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
-      "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": false,
@@ -1222,51 +1236,6 @@
           "w": 10,
           "o": 45,
           "inning": "Bihar Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "21ee7719-7b21-4967-8dfe-d2c56ab36875",
-      "name": "Railways vs Vidarbha, Group A, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Vidarbha won by 2 wkts",
-      "venue": "Western Railway Ground, Rajkot",
-      "date": "2026-12-21",
-      "dateTimeGMT": "2026-12-21T03:30:00",
-      "teams": [
-        "Railways",
-        "Vidarbha"
-      ],
-      "teamInfo": [
-        {
-          "name": "Railways",
-          "shortname": "RLYS",
-          "img": "https://g.cricapi.com/iapi/75-637897802979231020.png?w=48"
-        },
-        {
-          "name": "Vidarbha",
-          "shortname": "VID",
-          "img": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 291,
-          "w": 8,
-          "o": 50,
-          "inning": "Railways Inning 1"
-        },
-        {
-          "r": 292,
-          "w": 8,
-          "o": 49.1,
-          "inning": "Vidarbha Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
