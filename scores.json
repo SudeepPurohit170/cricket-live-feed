@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-25T08:30:38.295360+00:00",
+  "last_updated_utc": "2026-12-25T09:30:36.744763+00:00",
   "total_matches": 47,
   "info": {
-    "hitsToday": 32,
+    "hitsToday": 34,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 2,
+    "server": 21,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 407.7327,
+    "queryTime": 29.312,
     "s": 0,
-    "cache": 0
+    "cache": 1
   },
   "data": [
     {
@@ -45,7 +45,7 @@
       "id": "c36c30e2-2dfe-49f2-9085-5b2deb8bee95",
       "name": "Thailand vs Uzbekistan, 4th T20I, Uzbekistan tour of Thailand, 2026",
       "matchType": "t20",
-      "status": "Thailand need 114 runs",
+      "status": "Thailand need 63 runs in 66 balls",
       "venue": "Terdthai Cricket Ground, Bangkok",
       "date": "2026-12-25",
       "dateTimeGMT": "2026-12-25T06:30:00",
@@ -72,9 +72,9 @@
           "inning": "uzbekistan Inning 1"
         },
         {
-          "r": 17,
-          "w": 2,
-          "o": 3,
+          "r": 68,
+          "w": 4,
+          "o": 9,
           "inning": "Thailand,Uzbekistan Inning 1"
         }
       ],
