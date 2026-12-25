@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-25T05:30:38.683977+00:00",
-  "total_matches": 49,
+  "last_updated_utc": "2026-12-25T06:30:37.718157+00:00",
+  "total_matches": 48,
   "info": {
-    "hitsToday": 26,
+    "hitsToday": 28,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 7,
+    "server": 2,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 208.8587,
+    "queryTime": 373.7533,
     "s": 0,
     "cache": 0
   },
@@ -45,7 +45,7 @@
       "id": "3894427f-b621-4fed-85d6-5c8ccb60258b",
       "name": "Thailand vs Uzbekistan, 3rd T20I, Uzbekistan tour of Thailand, 2026",
       "matchType": "t20",
-      "status": "Match starts at Dec 25, 02:30 GMT",
+      "status": "Uzbekistan opt to bowl",
       "venue": "Terdthai Cricket Ground, Bangkok",
       "date": "2026-12-25",
       "dateTimeGMT": "2026-12-25T02:30:00",
@@ -64,8 +64,16 @@
           "img": "https://h.cricapi.com/img/icon512.png"
         }
       ],
+      "score": [
+        {
+          "r": 30,
+          "w": 2,
+          "o": 6,
+          "inning": "Thailand Inning 1"
+        }
+      ],
       "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -1259,51 +1267,6 @@
           "w": 8,
           "o": 49.1,
           "inning": "Vidarbha Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "ccbea5ac-fca7-4a9a-a3a3-ee87ad038706",
-      "name": "Gujarat vs Haryana, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Haryana won by 7 wkts",
-      "venue": "KSCA Cricket (3) Ground, Alur",
-      "date": "2026-12-21",
-      "dateTimeGMT": "2026-12-21T03:30:00",
-      "teams": [
-        "Gujarat",
-        "Haryana"
-      ],
-      "teamInfo": [
-        {
-          "name": "Gujarat",
-          "shortname": "GUJ",
-          "img": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=48"
-        },
-        {
-          "name": "Haryana",
-          "shortname": "HAR",
-          "img": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 174,
-          "w": 10,
-          "o": 45.1,
-          "inning": "Gujarat Inning 1"
-        },
-        {
-          "r": 175,
-          "w": 3,
-          "o": 18.5,
-          "inning": "Haryana Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
