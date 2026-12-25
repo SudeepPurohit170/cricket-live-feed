@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-25T07:30:40.401425+00:00",
+  "last_updated_utc": "2026-12-25T08:30:38.295360+00:00",
   "total_matches": 47,
   "info": {
-    "hitsToday": 30,
+    "hitsToday": 32,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 20,
+    "server": 2,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 206.7126,
+    "queryTime": 407.7327,
     "s": 0,
     "cache": 0
   },
@@ -42,54 +42,10 @@
       "matchEnded": false
     },
     {
-      "id": "3894427f-b621-4fed-85d6-5c8ccb60258b",
-      "name": "Thailand vs Uzbekistan, 3rd T20I, Uzbekistan tour of Thailand, 2026",
-      "matchType": "t20",
-      "status": "Uzbekistan need 92 runs in 42 balls",
-      "venue": "Terdthai Cricket Ground, Bangkok",
-      "date": "2026-12-25",
-      "dateTimeGMT": "2026-12-25T02:30:00",
-      "teams": [
-        "Thailand",
-        "Uzbekistan"
-      ],
-      "teamInfo": [
-        {
-          "name": "Thailand",
-          "shortname": "THAI",
-          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
-        },
-        {
-          "name": "Uzbekistan",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 138,
-          "w": 7,
-          "o": 20,
-          "inning": "Thailand Inning 1"
-        },
-        {
-          "r": 47,
-          "w": 3,
-          "o": 13,
-          "inning": "Uzbekistan Inning 1"
-        }
-      ],
-      "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
       "id": "c36c30e2-2dfe-49f2-9085-5b2deb8bee95",
       "name": "Thailand vs Uzbekistan, 4th T20I, Uzbekistan tour of Thailand, 2026",
       "matchType": "t20",
-      "status": "Uzbekistan opt to bat",
+      "status": "Thailand need 114 runs",
       "venue": "Terdthai Cricket Ground, Bangkok",
       "date": "2026-12-25",
       "dateTimeGMT": "2026-12-25T06:30:00",
@@ -110,14 +66,20 @@
       ],
       "score": [
         {
-          "r": 41,
-          "w": 0,
-          "o": 7,
+          "r": 130,
+          "w": 3,
+          "o": 20,
           "inning": "uzbekistan Inning 1"
+        },
+        {
+          "r": 17,
+          "w": 2,
+          "o": 3,
+          "inning": "Thailand,Uzbekistan Inning 1"
         }
       ],
       "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -2004,6 +1966,50 @@
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "3894427f-b621-4fed-85d6-5c8ccb60258b",
+      "name": "Thailand vs Uzbekistan, 3rd T20I, Uzbekistan tour of Thailand, 2026",
+      "matchType": "t20",
+      "status": "Thailand won by 77 runs",
+      "venue": "Terdthai Cricket Ground, Bangkok",
+      "date": "2026-12-25",
+      "dateTimeGMT": "2026-12-25T02:30:00",
+      "teams": [
+        "Thailand",
+        "Uzbekistan"
+      ],
+      "teamInfo": [
+        {
+          "name": "Thailand",
+          "shortname": "THAI",
+          "img": "https://g.cricapi.com/iapi/661-637873698140793668.webp?w=48"
+        },
+        {
+          "name": "Uzbekistan",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 138,
+          "w": 7,
+          "o": 20,
+          "inning": "Thailand Inning 1"
+        },
+        {
+          "r": 61,
+          "w": 10,
+          "o": 16.5,
+          "inning": "Uzbekistan Inning 1"
+        }
+      ],
+      "series_id": "a203797e-9e91-4bf3-a357-fa4eb7780b98",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
