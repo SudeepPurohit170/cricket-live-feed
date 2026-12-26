@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-26T13:30:42.177606+00:00",
+  "last_updated_utc": "2026-12-26T14:30:40.456861+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 44,
+    "hitsToday": 46,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 15,
+    "server": 9,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 210.3277,
+    "queryTime": 30.9327,
     "s": 0,
-    "cache": 0
+    "cache": 1
   },
   "data": [
     {
@@ -36,6 +36,43 @@
       ],
       "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
       "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "1fb2d3b8-7574-4519-9bc7-b85852b6c372",
+      "name": "UP Kings vs Real Challengers Bengaluru, Qualifier 1 (Winner of 29th and Winner of 120th), Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "UP Kings opt to bat",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-26",
+      "dateTimeGMT": "2026-12-26T13:30:00",
+      "teams": [
+        "UP Kings",
+        "Real Challengers Bengaluru"
+      ],
+      "teamInfo": [
+        {
+          "name": "Real Challengers Bengaluru",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Up Kings",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 88,
+          "w": 5,
+          "o": 8.5,
+          "inning": "up kings Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -73,35 +110,6 @@
       ],
       "series_id": "cd958309-16e8-4643-b3c4-8e42b3a1c5c2",
       "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
-    },
-    {
-      "id": "1fb2d3b8-7574-4519-9bc7-b85852b6c372",
-      "name": "UP Kings vs Real Challengers Bengaluru, Qualifier 1 (Winner of 29th and Winner of 120th), Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "UP Kings opt to bat",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-26",
-      "dateTimeGMT": "2026-12-26T13:30:00",
-      "teams": [
-        "UP Kings",
-        "Real Challengers Bengaluru"
-      ],
-      "teamInfo": [
-        {
-          "name": "Real Challengers Bengaluru",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Up Kings",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": false,
