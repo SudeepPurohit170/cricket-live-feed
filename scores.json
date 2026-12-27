@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-27T04:30:50.300781+00:00",
+  "last_updated_utc": "2026-12-27T05:30:39.625685+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 26,
+    "hitsToday": 28,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 8,
+    "server": 14,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 30.4825,
+    "queryTime": 30.5706,
     "s": 0,
     "cache": 1
   },
@@ -67,9 +67,9 @@
       ],
       "score": [
         {
-          "r": 53,
-          "w": 1,
-          "o": 7,
+          "r": 164,
+          "w": 2,
+          "o": 24,
           "inning": "Gujarat Inning 1"
         }
       ],
@@ -106,9 +106,9 @@
       ],
       "score": [
         {
-          "r": 24,
-          "w": 1,
-          "o": 7,
+          "r": 119,
+          "w": 2,
+          "o": 23,
           "inning": "Jharkhand Inning 1"
         }
       ],
@@ -145,9 +145,9 @@
       ],
       "score": [
         {
-          "r": 42,
-          "w": 0,
-          "o": 7,
+          "r": 139,
+          "w": 1,
+          "o": 24,
           "inning": "Saurashtra Inning 1"
         }
       ],
@@ -184,9 +184,9 @@
       ],
       "score": [
         {
-          "r": 71,
+          "r": 150,
           "w": 1,
-          "o": 11.5,
+          "o": 27.5,
           "inning": "Madhya Pradesh Inning 1"
         }
       ],
@@ -223,9 +223,9 @@
       ],
       "score": [
         {
-          "r": 72,
-          "w": 0,
-          "o": 11.3,
+          "r": 164,
+          "w": 1,
+          "o": 26,
           "inning": "uttarakhand Inning 1"
         }
       ],
@@ -262,9 +262,9 @@
       ],
       "score": [
         {
-          "r": 76,
-          "w": 0,
-          "o": 11.5,
+          "r": 160,
+          "w": 1,
+          "o": 27.1,
           "inning": "Vidarbha Inning 1"
         }
       ],
@@ -301,9 +301,9 @@
       ],
       "score": [
         {
-          "r": 47,
-          "w": 1,
-          "o": 10.4,
+          "r": 90,
+          "w": 4,
+          "o": 24.3,
           "inning": "tamil nadu Inning 1"
         }
       ],
@@ -340,9 +340,9 @@
       ],
       "score": [
         {
-          "r": 45,
+          "r": 121,
           "w": 0,
-          "o": 7,
+          "o": 21,
           "inning": "jammu and kashmir Inning 1"
         }
       ],
@@ -379,9 +379,9 @@
       ],
       "score": [
         {
-          "r": 38,
-          "w": 1,
-          "o": 8.5,
+          "r": 106,
+          "w": 3,
+          "o": 23,
           "inning": "Chandigarh Inning 1"
         }
       ],
@@ -418,9 +418,9 @@
       ],
       "score": [
         {
-          "r": 56,
-          "w": 0,
-          "o": 14,
+          "r": 162,
+          "w": 2,
+          "o": 32,
           "inning": "Uttar Pradesh Inning 1"
         }
       ],
@@ -457,9 +457,9 @@
       ],
       "score": [
         {
-          "r": 44,
-          "w": 2,
-          "o": 11.3,
+          "r": 90,
+          "w": 4,
+          "o": 26,
           "inning": "Tripura Inning 1"
         }
       ],
@@ -496,9 +496,9 @@
       ],
       "score": [
         {
-          "r": 51,
+          "r": 128,
           "w": 5,
-          "o": 11.2,
+          "o": 26,
           "inning": "Kerala Inning 1"
         }
       ],
@@ -535,9 +535,9 @@
       ],
       "score": [
         {
-          "r": 79,
-          "w": 0,
-          "o": 15.4,
+          "r": 136,
+          "w": 3,
+          "o": 29.1,
           "inning": "Assam Inning 1"
         }
       ],
@@ -574,9 +574,9 @@
       ],
       "score": [
         {
-          "r": 36,
-          "w": 0,
-          "o": 8.4,
+          "r": 157,
+          "w": 2,
+          "o": 27,
           "inning": "Punjab Inning 1"
         }
       ],
@@ -613,9 +613,9 @@
       ],
       "score": [
         {
-          "r": 35,
+          "r": 137,
           "w": 3,
-          "o": 7.5,
+          "o": 23,
           "inning": "delhi Inning 1"
         }
       ],
@@ -652,9 +652,9 @@
       ],
       "score": [
         {
-          "r": 46,
-          "w": 0,
-          "o": 7.3,
+          "r": 100,
+          "w": 6,
+          "o": 25,
           "inning": "chhattisgarh Inning 1"
         }
       ],
