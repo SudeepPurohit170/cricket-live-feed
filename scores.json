@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-27T03:57:16.604825+00:00",
+  "last_updated_utc": "2026-12-27T04:30:50.300781+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 24,
+    "hitsToday": 26,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 11,
+    "server": 8,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 206.864,
+    "queryTime": 30.4825,
     "s": 0,
-    "cache": 0
+    "cache": 1
   },
   "data": [
     {
@@ -65,8 +65,16 @@
           "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 53,
+          "w": 1,
+          "o": 7,
+          "inning": "Gujarat Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -96,8 +104,16 @@
           "img": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 24,
+          "w": 1,
+          "o": 7,
+          "inning": "Jharkhand Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -127,8 +143,16 @@
           "img": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 42,
+          "w": 0,
+          "o": 7,
+          "inning": "Saurashtra Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -158,8 +182,16 @@
           "img": "https://g.cricapi.com/iapi/75-637897802979231020.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 71,
+          "w": 1,
+          "o": 11.5,
+          "inning": "Madhya Pradesh Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -189,8 +221,16 @@
           "img": "https://g.cricapi.com/iapi/95-637897806132002810.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 72,
+          "w": 0,
+          "o": 11.3,
+          "inning": "uttarakhand Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -222,14 +262,14 @@
       ],
       "score": [
         {
-          "r": 31,
+          "r": 76,
           "w": 0,
-          "o": 4,
+          "o": 11.5,
           "inning": "Vidarbha Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -261,9 +301,9 @@
       ],
       "score": [
         {
-          "r": 13,
-          "w": 0,
-          "o": 3,
+          "r": 47,
+          "w": 1,
+          "o": 10.4,
           "inning": "tamil nadu Inning 1"
         }
       ],
@@ -298,8 +338,16 @@
           "img": "https://g.cricapi.com/iapi/80-637897803943638638.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 45,
+          "w": 0,
+          "o": 7,
+          "inning": "jammu and kashmir Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -329,8 +377,16 @@
           "img": "https://g.cricapi.com/iapi/45-637897797960178569.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 38,
+          "w": 1,
+          "o": 8.5,
+          "inning": "Chandigarh Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -362,9 +418,9 @@
       ],
       "score": [
         {
-          "r": 23,
+          "r": 56,
           "w": 0,
-          "o": 7,
+          "o": 14,
           "inning": "Uttar Pradesh Inning 1"
         }
       ],
@@ -401,9 +457,9 @@
       ],
       "score": [
         {
-          "r": 13,
-          "w": 0,
-          "o": 2.5,
+          "r": 44,
+          "w": 2,
+          "o": 11.3,
           "inning": "Tripura Inning 1"
         }
       ],
@@ -440,9 +496,9 @@
       ],
       "score": [
         {
-          "r": 25,
-          "w": 3,
-          "o": 6,
+          "r": 51,
+          "w": 5,
+          "o": 11.2,
           "inning": "Kerala Inning 1"
         }
       ],
@@ -479,9 +535,9 @@
       ],
       "score": [
         {
-          "r": 25,
+          "r": 79,
           "w": 0,
-          "o": 6.4,
+          "o": 15.4,
           "inning": "Assam Inning 1"
         }
       ],
@@ -516,8 +572,16 @@
           "img": "https://g.cricapi.com/iapi/72-637897801965344275.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 36,
+          "w": 0,
+          "o": 8.4,
+          "inning": "Punjab Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -547,8 +611,16 @@
           "img": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 35,
+          "w": 3,
+          "o": 7.5,
+          "inning": "delhi Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -578,8 +650,16 @@
           "img": "https://g.cricapi.com/iapi/76-637897803285904034.png?w=48"
         }
       ],
+      "score": [
+        {
+          "r": 46,
+          "w": 0,
+          "o": 7.3,
+          "inning": "chhattisgarh Inning 1"
+        }
+      ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
