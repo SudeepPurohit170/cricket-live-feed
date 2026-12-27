@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-27T11:30:44.558382+00:00",
+  "last_updated_utc": "2026-12-27T12:30:38.507147+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 42,
+    "hitsToday": 44,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 18,
+    "server": 2,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 206.1723,
+    "queryTime": 28.8119,
     "s": 0,
-    "cache": 0
+    "cache": 1
   },
   "data": [
     {
@@ -36,186 +36,6 @@
       ],
       "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
       "fantasyEnabled": false,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "6554b50c-d67e-4ae5-9a0a-428679c21f0a",
-      "name": "Hyderabad vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Hyderabad need 30 runs in 30 balls",
-      "venue": "KSCA Cricket Ground, Alur",
-      "date": "2026-12-27",
-      "dateTimeGMT": "2026-12-27T03:30:00",
-      "teams": [
-        "Hyderabad",
-        "Jharkhand"
-      ],
-      "teamInfo": [
-        {
-          "name": "Hyderabad",
-          "shortname": "HYD",
-          "img": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=48"
-        },
-        {
-          "name": "Jharkhand",
-          "shortname": "JHKD",
-          "img": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 388,
-          "w": 10,
-          "o": 49.2,
-          "inning": "Jharkhand Inning 1"
-        },
-        {
-          "r": 359,
-          "w": 5,
-          "o": 45,
-          "inning": "Hyderabad Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "1198f3d5-7aab-4a97-b587-61bc5a64003a",
-      "name": "Uttarakhand vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Andhra need 35 runs in 18 balls",
-      "venue": "Sanosara Cricket Ground A, Rajkot",
-      "date": "2026-12-27",
-      "dateTimeGMT": "2026-12-27T03:30:00",
-      "teams": [
-        "Uttarakhand",
-        "Andhra"
-      ],
-      "teamInfo": [
-        {
-          "name": "Andhra",
-          "shortname": "AP",
-          "img": "https://g.cricapi.com/iapi/2-637897787068768481.png?w=48"
-        },
-        {
-          "name": "Uttarakhand",
-          "shortname": "UTK",
-          "img": "https://g.cricapi.com/iapi/95-637897806132002810.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 356,
-          "w": 7,
-          "o": 50,
-          "inning": "uttarakhand Inning 1"
-        },
-        {
-          "r": 322,
-          "w": 8,
-          "o": 47,
-          "inning": "Uttarakhand,Andhra Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "b54bffb8-9ae0-4f67-894e-341371ec5445",
-      "name": "Chandigarh vs Maharashtra, Group C, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Maharashtra need 24 runs in 27 balls",
-      "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
-      "date": "2026-12-27",
-      "dateTimeGMT": "2026-12-27T03:30:00",
-      "teams": [
-        "Chandigarh",
-        "Maharashtra"
-      ],
-      "teamInfo": [
-        {
-          "name": "Chandigarh",
-          "shortname": "CDG",
-          "img": "https://g.cricapi.com/iapi/17-637897790786615930.png?w=48"
-        },
-        {
-          "name": "Maharashtra",
-          "shortname": "MAH",
-          "img": "https://g.cricapi.com/iapi/45-637897797960178569.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 283,
-          "w": 7,
-          "o": 50,
-          "inning": "Chandigarh Inning 1"
-        },
-        {
-          "r": 260,
-          "w": 6,
-          "o": 45.3,
-          "inning": "Maharashtra Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "b30cbc6b-c8cc-4b57-8386-0316a2c439ad",
-      "name": "Himachal Pradesh vs Delhi, Group C, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Himachal Pradesh need 60 runs in 24 balls",
-      "venue": "ADSA Railways Cricket Ground, Ahmedabad",
-      "date": "2026-12-27",
-      "dateTimeGMT": "2026-12-27T03:30:00",
-      "teams": [
-        "Himachal Pradesh",
-        "Delhi"
-      ],
-      "teamInfo": [
-        {
-          "name": "Delhi",
-          "shortname": "DEL",
-          "img": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=48"
-        },
-        {
-          "name": "Himachal Pradesh",
-          "shortname": "HP",
-          "img": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 379,
-          "w": 10,
-          "o": 49.5,
-          "inning": "delhi Inning 1"
-        },
-        {
-          "r": 320,
-          "w": 8,
-          "o": 46,
-          "inning": "Himachal Pradesh,Delhi Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -1567,6 +1387,51 @@
       "matchEnded": true
     },
     {
+      "id": "6554b50c-d67e-4ae5-9a0a-428679c21f0a",
+      "name": "Hyderabad vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Match tied  -  Super over in progress...",
+      "venue": "KSCA Cricket Ground, Alur",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T03:30:00",
+      "teams": [
+        "Hyderabad",
+        "Jharkhand"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hyderabad",
+          "shortname": "HYD",
+          "img": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=48"
+        },
+        {
+          "name": "Jharkhand",
+          "shortname": "JHKD",
+          "img": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 388,
+          "w": 10,
+          "o": 49.2,
+          "inning": "Jharkhand Inning 1"
+        },
+        {
+          "r": 388,
+          "w": 10,
+          "o": 50,
+          "inning": "Hyderabad Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
       "id": "e014acf0-6a6e-48b1-a196-f2b667ca6dae",
       "name": "Saurashtra vs Haryana, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
@@ -1647,6 +1512,51 @@
           "w": 5,
           "o": 49.1,
           "inning": "Railways Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "1198f3d5-7aab-4a97-b587-61bc5a64003a",
+      "name": "Uttarakhand vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Uttarakhand won by 24 runs",
+      "venue": "Sanosara Cricket Ground A, Rajkot",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T03:30:00",
+      "teams": [
+        "Uttarakhand",
+        "Andhra"
+      ],
+      "teamInfo": [
+        {
+          "name": "Andhra",
+          "shortname": "AP",
+          "img": "https://g.cricapi.com/iapi/2-637897787068768481.png?w=48"
+        },
+        {
+          "name": "Uttarakhand",
+          "shortname": "UTK",
+          "img": "https://g.cricapi.com/iapi/95-637897806132002810.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 356,
+          "w": 7,
+          "o": 50,
+          "inning": "uttarakhand Inning 1"
+        },
+        {
+          "r": 332,
+          "w": 10,
+          "o": 48.4,
+          "inning": "Uttarakhand,Andhra Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -1782,6 +1692,51 @@
           "w": 10,
           "o": 40.1,
           "inning": "Jammu and Kashmir,Services Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "b54bffb8-9ae0-4f67-894e-341371ec5445",
+      "name": "Chandigarh vs Maharashtra, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Maharashtra won by 3 wkts",
+      "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T03:30:00",
+      "teams": [
+        "Chandigarh",
+        "Maharashtra"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chandigarh",
+          "shortname": "CDG",
+          "img": "https://g.cricapi.com/iapi/17-637897790786615930.png?w=48"
+        },
+        {
+          "name": "Maharashtra",
+          "shortname": "MAH",
+          "img": "https://g.cricapi.com/iapi/45-637897797960178569.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 283,
+          "w": 7,
+          "o": 50,
+          "inning": "Chandigarh Inning 1"
+        },
+        {
+          "r": 284,
+          "w": 7,
+          "o": 49,
+          "inning": "Maharashtra Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -2017,10 +1972,55 @@
       "matchEnded": true
     },
     {
+      "id": "b30cbc6b-c8cc-4b57-8386-0316a2c439ad",
+      "name": "Himachal Pradesh vs Delhi, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Delhi won by 37 runs",
+      "venue": "ADSA Railways Cricket Ground, Ahmedabad",
+      "date": "2026-12-27",
+      "dateTimeGMT": "2026-12-27T03:30:00",
+      "teams": [
+        "Himachal Pradesh",
+        "Delhi"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi",
+          "shortname": "DEL",
+          "img": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=48"
+        },
+        {
+          "name": "Himachal Pradesh",
+          "shortname": "HP",
+          "img": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 379,
+          "w": 10,
+          "o": 49.5,
+          "inning": "delhi Inning 1"
+        },
+        {
+          "r": 342,
+          "w": 10,
+          "o": 48.5,
+          "inning": "Himachal Pradesh,Delhi Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
       "id": "fe9ebb3c-2fab-4413-8fa5-9e4eba3d939a",
       "name": "Chhattisgarh vs Rajasthan, Group C, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Match tied  -  Chhattisgarh won the Super over",
+      "status": "Match tied  -  Rajasthan won the Super over",
       "venue": "Gujarat College Ground, Ahmedabad",
       "date": "2026-12-27",
       "dateTimeGMT": "2026-12-27T03:30:00",
