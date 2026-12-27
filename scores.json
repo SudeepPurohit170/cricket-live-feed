@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-27T21:30:40.068760+00:00",
+  "last_updated_utc": "2026-12-27T21:49:25.477261+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 6,
+    "hitsToday": 8,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 17,
+    "server": 21,
     "offsetRows": 0,
     "totalRows": 17486,
-    "queryTime": 1325.375,
+    "queryTime": 196.8666,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
