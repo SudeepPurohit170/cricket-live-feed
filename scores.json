@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-28T07:30:48.962567+00:00",
+  "last_updated_utc": "2026-12-28T08:30:40.120307+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 30,
+    "hitsToday": 32,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 20,
+    "server": 2,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 253.7824,
+    "queryTime": 30.7288,
     "s": 0,
-    "cache": 0
+    "cache": 1
   },
   "data": [
     {
@@ -82,7 +82,7 @@
       "id": "05496aef-1289-4484-a2b4-852c6488cbdd",
       "name": "Indonesia Women vs Philippines Women, 1st T20I, Philippines Women tour of Indonesia, 2026",
       "matchType": "t20",
-      "status": "Match not started",
+      "status": "Match starts at Dec 29, 01:30 GMT",
       "venue": "Udayana Cricket Ground, Bali",
       "date": "2026-12-29",
       "dateTimeGMT": "2026-12-29T01:30:00",
