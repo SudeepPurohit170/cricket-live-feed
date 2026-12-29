@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-29T01:30:38.926493+00:00",
+  "last_updated_utc": "2026-12-29T02:30:42.191128+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 16,
+    "hitsToday": 18,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 12,
+    "server": 11,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 30.4121,
+    "queryTime": 31.441,
     "s": 0,
     "cache": 1
   },
@@ -35,6 +35,37 @@
         }
       ],
       "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
+      "fantasyEnabled": false,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "05496aef-1289-4484-a2b4-852c6488cbdd",
+      "name": "Indonesia Women vs Philippines Women, 1st T20I, Philippines Women tour of Indonesia, 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 29, 01:30 GMT",
+      "venue": "Udayana Cricket Ground, Bali",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T01:30:00",
+      "teams": [
+        "Indonesia Women",
+        "Philippines Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Indonesia Women",
+          "shortname": "INA-W",
+          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
+        },
+        {
+          "name": "Philippines Women",
+          "shortname": "PHW",
+          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
+        }
+      ],
+      "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -73,37 +104,6 @@
       ],
       "series_id": "cd958309-16e8-4643-b3c4-8e42b3a1c5c2",
       "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
-    },
-    {
-      "id": "05496aef-1289-4484-a2b4-852c6488cbdd",
-      "name": "Indonesia Women vs Philippines Women, 1st T20I, Philippines Women tour of Indonesia, 2026",
-      "matchType": "t20",
-      "status": "Match starts at Dec 29, 01:30 GMT",
-      "venue": "Udayana Cricket Ground, Bali",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T01:30:00",
-      "teams": [
-        "Indonesia Women",
-        "Philippines Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Indonesia Women",
-          "shortname": "INA-W",
-          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
-        },
-        {
-          "name": "Philippines Women",
-          "shortname": "PHW",
-          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
-        }
-      ],
-      "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
-      "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": false,
