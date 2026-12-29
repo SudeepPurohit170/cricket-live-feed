@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-29T05:30:44.130058+00:00",
+  "last_updated_utc": "2026-12-29T06:30:40.435777+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 26,
+    "hitsToday": 28,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 7,
+    "server": 17,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 28.472,
+    "queryTime": 204.0682,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
@@ -98,9 +98,9 @@
       ],
       "score": [
         {
-          "r": 53,
-          "w": 1,
-          "o": 11,
+          "r": 222,
+          "w": 3,
+          "o": 39,
           "inning": "mumbai Inning 1"
         }
       ],
@@ -137,9 +137,9 @@
       ],
       "score": [
         {
-          "r": 55,
-          "w": 0,
-          "o": 10,
+          "r": 243,
+          "w": 2,
+          "o": 38,
           "inning": "gujarat Inning 1"
         }
       ],
@@ -176,9 +176,9 @@
       ],
       "score": [
         {
-          "r": 105,
-          "w": 1,
-          "o": 17,
+          "r": 212,
+          "w": 4,
+          "o": 36.5,
           "inning": "Tamil Nadu Inning 1"
         }
       ],
@@ -215,9 +215,9 @@
       ],
       "score": [
         {
-          "r": 82,
-          "w": 2,
-          "o": 14.4,
+          "r": 202,
+          "w": 6,
+          "o": 41,
           "inning": "Bihar Inning 1"
         }
       ],
@@ -232,7 +232,7 @@
       "id": "c64a07ae-7796-4b30-a967-af6782897b2e",
       "name": "Baroda vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Andhra opt to bowl",
+      "status": "Andhra need 113 runs",
       "venue": "Niranjan Shah Stadium C, Rajkot",
       "date": "2026-12-29",
       "dateTimeGMT": "2026-12-29T03:30:00",
@@ -254,10 +254,16 @@
       ],
       "score": [
         {
-          "r": 87,
-          "w": 4,
-          "o": 16.4,
+          "r": 145,
+          "w": 10,
+          "o": 32.3,
           "inning": "Baroda Inning 1"
+        },
+        {
+          "r": 33,
+          "w": 0,
+          "o": 3,
+          "inning": "Andhra Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -293,9 +299,9 @@
       ],
       "score": [
         {
-          "r": 59,
-          "w": 1,
-          "o": 15,
+          "r": 188,
+          "w": 4,
+          "o": 37.3,
           "inning": "Uttarakhand Inning 1"
         }
       ],
@@ -332,9 +338,9 @@
       ],
       "score": [
         {
-          "r": 40,
-          "w": 0,
-          "o": 12.5,
+          "r": 142,
+          "w": 5,
+          "o": 37,
           "inning": "Chandigarh Inning 1"
         }
       ],
@@ -371,9 +377,9 @@
       ],
       "score": [
         {
-          "r": 45,
-          "w": 1,
-          "o": 9,
+          "r": 210,
+          "w": 5,
+          "o": 40,
           "inning": "jammu and kashmir Inning 1"
         }
       ],
@@ -410,9 +416,9 @@
       ],
       "score": [
         {
-          "r": 68,
-          "w": 1,
-          "o": 10,
+          "r": 218,
+          "w": 4,
+          "o": 38,
           "inning": "Hyderabad Inning 1"
         }
       ],
@@ -449,9 +455,9 @@
       ],
       "score": [
         {
-          "r": 91,
-          "w": 3,
-          "o": 21.3,
+          "r": 264,
+          "w": 6,
+          "o": 47.1,
           "inning": "Kerala Inning 1"
         }
       ],
@@ -488,9 +494,9 @@
       ],
       "score": [
         {
-          "r": 78,
-          "w": 3,
-          "o": 18.2,
+          "r": 233,
+          "w": 6,
+          "o": 44,
           "inning": "Karnataka Inning 1"
         }
       ],
@@ -527,9 +533,9 @@
       ],
       "score": [
         {
-          "r": 156,
-          "w": 1,
-          "o": 18,
+          "r": 295,
+          "w": 3,
+          "o": 38.4,
           "inning": "Bengal Inning 1"
         }
       ],
@@ -566,9 +572,9 @@
       ],
       "score": [
         {
-          "r": 109,
-          "w": 2,
-          "o": 18.3,
+          "r": 235,
+          "w": 5,
+          "o": 42,
           "inning": "Tripura Inning 1"
         }
       ],
@@ -605,9 +611,9 @@
       ],
       "score": [
         {
-          "r": 66,
-          "w": 3,
-          "o": 15,
+          "r": 218,
+          "w": 8,
+          "o": 45,
           "inning": "punjab Inning 1"
         }
       ],
@@ -644,9 +650,9 @@
       ],
       "score": [
         {
-          "r": 63,
-          "w": 1,
-          "o": 12.5,
+          "r": 235,
+          "w": 5,
+          "o": 40.4,
           "inning": "Maharashtra Inning 1"
         }
       ],
@@ -683,14 +689,45 @@
       ],
       "score": [
         {
-          "r": 67,
-          "w": 1,
-          "o": 11,
+          "r": 191,
+          "w": 4,
+          "o": 37,
           "inning": "Goa Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
       "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "7736f574-625f-4ef6-91ef-e5e120927384",
+      "name": "Indonesia Women vs Philippines Women, 2nd T20I, Philippines Women tour of Indonesia, 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 29, 06:00 GMT",
+      "venue": "Udayana Cricket Ground, Bali",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T06:00:00",
+      "teams": [
+        "Indonesia Women",
+        "Philippines Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Indonesia Women",
+          "shortname": "INA-W",
+          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
+        },
+        {
+          "name": "Philippines Women",
+          "shortname": "PHW",
+          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
+        }
+      ],
+      "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
+      "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -728,37 +765,6 @@
       ],
       "series_id": "cd958309-16e8-4643-b3c4-8e42b3a1c5c2",
       "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": false,
-      "matchEnded": false
-    },
-    {
-      "id": "7736f574-625f-4ef6-91ef-e5e120927384",
-      "name": "Indonesia Women vs Philippines Women, 2nd T20I, Philippines Women tour of Indonesia, 2026",
-      "matchType": "t20",
-      "status": "Match starts at Dec 29, 06:00 GMT",
-      "venue": "Udayana Cricket Ground, Bali",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T06:00:00",
-      "teams": [
-        "Indonesia Women",
-        "Philippines Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Indonesia Women",
-          "shortname": "INA-W",
-          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
-        },
-        {
-          "name": "Philippines Women",
-          "shortname": "PHW",
-          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
-        }
-      ],
-      "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
-      "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": false,
