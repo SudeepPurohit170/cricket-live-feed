@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-29T21:30:42.963017+00:00",
+  "last_updated_utc": "2026-12-29T22:30:39.207289+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 8,
+    "hitsToday": 10,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 20,
+    "server": 24,
     "offsetRows": 0,
-    "totalRows": 17483,
-    "queryTime": 238.3913,
+    "totalRows": 17486,
+    "queryTime": 214.8775,
     "s": 0,
     "cache": 0
   },
@@ -79,25 +79,30 @@
       "matchEnded": false
     },
     {
-      "id": "3252027e-4bb3-411a-90a9-19f1f9afb13d",
-      "name": "Tbc vs Tbc, 1st Semi Final Winner of (Q1 v Q4), Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Match starts at Jan 05, 03:30 GMT",
-      "venue": "TBC, TBC",
-      "date": "2027-01-05",
-      "dateTimeGMT": "2027-01-05T03:30:00",
+      "id": "99326b0c-7bbe-4412-94dd-a8889b0a3855",
+      "name": "Indonesia Women vs Philippines Women, 3rd T20I, Philippines Women tour of Indonesia, 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 30, 01:30 GMT",
+      "venue": "Udayana Cricket Ground, Bali",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T01:30:00",
       "teams": [
-        "Tbc",
-        "Tbc"
+        "Indonesia Women",
+        "Philippines Women"
       ],
       "teamInfo": [
         {
-          "name": "Tbc",
-          "shortname": "TBC",
-          "img": "https://h.cricapi.com/img/icon512.png"
+          "name": "Indonesia Women",
+          "shortname": "INA-W",
+          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
+        },
+        {
+          "name": "Philippines Women",
+          "shortname": "PHW",
+          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
         }
       ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "series_id": "c573611c-da3b-4988-8409-bdda232cadca",
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -105,25 +110,30 @@
       "matchEnded": false
     },
     {
-      "id": "80e1c53c-13c3-43e0-a9c1-1b8ccaf64c98",
-      "name": "Tbc vs Tbc, 2nd Semi Final Winner of (Q2 v Q3), Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Match starts at Jan 06, 03:30 GMT",
-      "venue": "TBC, TBC",
-      "date": "2027-01-06",
-      "dateTimeGMT": "2027-01-06T03:30:00",
+      "id": "d2b15cfe-d6f8-402c-8826-f52aad9139ca",
+      "name": "Indonesia Women vs Philippines Women, 4th T20I, Philippines Women tour of Indonesia, 2026",
+      "matchType": "t20",
+      "status": "Match starts at Dec 30, 06:00 GMT",
+      "venue": "Udayana Cricket Ground, Bali",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T06:00:00",
       "teams": [
-        "Tbc",
-        "Tbc"
+        "Indonesia Women",
+        "Philippines Women"
       ],
       "teamInfo": [
         {
-          "name": "Tbc",
-          "shortname": "TBC",
-          "img": "https://h.cricapi.com/img/icon512.png"
+          "name": "Indonesia Women",
+          "shortname": "INA-W",
+          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
+        },
+        {
+          "name": "Philippines Women",
+          "shortname": "PHW",
+          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
         }
       ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "series_id": "c573611c-da3b-4988-8409-bdda232cadca",
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -131,25 +141,30 @@
       "matchEnded": false
     },
     {
-      "id": "a8d82b2e-b993-4179-88cc-99d367cac632",
-      "name": "Tbc vs Tbc, Final, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Match starts at Jan 08, 03:30 GMT",
-      "venue": "TBC, TBC",
-      "date": "2027-01-08",
-      "dateTimeGMT": "2027-01-08T03:30:00",
+      "id": "e526ef50-0686-4480-ab57-f216fcdf9b0a",
+      "name": "Indonesia Women vs Philippines Women, 5th T20I, Philippines Women tour of Indonesia, 2026",
+      "matchType": "t20",
+      "status": "Match not started",
+      "venue": "Udayana Cricket Ground, Bali",
+      "date": "2026-12-31",
+      "dateTimeGMT": "2026-12-31T01:30:00",
       "teams": [
-        "Tbc",
-        "Tbc"
+        "Indonesia Women",
+        "Philippines Women"
       ],
       "teamInfo": [
         {
-          "name": "Tbc",
-          "shortname": "TBC",
-          "img": "https://h.cricapi.com/img/icon512.png"
+          "name": "Indonesia Women",
+          "shortname": "INA-W",
+          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
+        },
+        {
+          "name": "Philippines Women",
+          "shortname": "PHW",
+          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
         }
       ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "series_id": "c573611c-da3b-4988-8409-bdda232cadca",
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
@@ -1508,8 +1523,8 @@
       "id": "c64a07ae-7796-4b30-a967-af6782897b2e",
       "name": "Baroda vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "",
-      "venue": "",
+      "status": "Andhra won by 9 wkts",
+      "venue": "Niranjan Shah Stadium C, Rajkot",
       "date": "2026-12-29",
       "dateTimeGMT": "2026-12-29T03:30:00",
       "teams": [
