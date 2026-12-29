@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-29T20:30:38.752339+00:00",
+  "last_updated_utc": "2026-12-29T21:30:42.963017+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 6,
+    "hitsToday": 8,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 22,
+    "server": 20,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 256.9086,
+    "queryTime": 238.3913,
     "s": 0,
     "cache": 0
   },
@@ -1508,8 +1508,8 @@
       "id": "c64a07ae-7796-4b30-a967-af6782897b2e",
       "name": "Baroda vs Andhra, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Andhra won by 9 wkts",
-      "venue": "Niranjan Shah Stadium C, Rajkot",
+      "status": "",
+      "venue": "",
       "date": "2026-12-29",
       "dateTimeGMT": "2026-12-29T03:30:00",
       "teams": [
