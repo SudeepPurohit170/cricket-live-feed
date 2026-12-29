@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-29T11:30:43.420348+00:00",
+  "last_updated_utc": "2026-12-29T11:57:06.547476+00:00",
   "total_matches": 46,
   "info": {
-    "hitsToday": 38,
+    "hitsToday": 40,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 14,
+    "server": 6,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 29.9455,
+    "queryTime": 204.6319,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
@@ -36,321 +36,6 @@
       ],
       "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
       "fantasyEnabled": false,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "7189a757-cf2c-4a59-9b5a-e8e1e03228a6",
-      "name": "Haryana vs Mumbai, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Haryana need 56 runs in 36 balls",
-      "venue": "KSCA Cricket Ground, Alur",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T03:30:00",
-      "teams": [
-        "Haryana",
-        "Mumbai"
-      ],
-      "teamInfo": [
-        {
-          "name": "Haryana",
-          "shortname": "HAR",
-          "img": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=48"
-        },
-        {
-          "name": "Mumbai",
-          "shortname": "MUM",
-          "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 307,
-          "w": 10,
-          "o": 49.5,
-          "inning": "mumbai Inning 1"
-        },
-        {
-          "r": 252,
-          "w": 5,
-          "o": 44,
-          "inning": "Haryana,Mumbai Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "f3e3e273-8731-4d21-a34c-5a45eed01596",
-      "name": "Gujarat vs Services, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Services need 192 runs in 31 balls",
-      "venue": "M. Chinnaswamy Stadium, Bengaluru",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T03:30:00",
-      "teams": [
-        "Gujarat",
-        "Services"
-      ],
-      "teamInfo": [
-        {
-          "name": "Gujarat",
-          "shortname": "GUJ",
-          "img": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=48"
-        },
-        {
-          "name": "Services",
-          "shortname": "SER",
-          "img": "https://g.cricapi.com/iapi/80-637897803943638638.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 346,
-          "w": 7,
-          "o": 50,
-          "inning": "gujarat Inning 1"
-        },
-        {
-          "r": 155,
-          "w": 9,
-          "o": 44.5,
-          "inning": "Gujarat,Services Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "5e2b5c06-6138-4be7-adae-c6608d3b732e",
-      "name": "Tamil Nadu vs Vidarbha, Group A, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Vidarbha need 34 runs in 23 balls",
-      "venue": "Sanosara Cricket Ground B, Rajkot",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T03:30:00",
-      "teams": [
-        "Tamil Nadu",
-        "Vidarbha"
-      ],
-      "teamInfo": [
-        {
-          "name": "Tamil Nadu",
-          "shortname": "TN",
-          "img": "https://g.cricapi.com/iapi/87-637897804625426972.png?w=48"
-        },
-        {
-          "name": "Vidarbha",
-          "shortname": "VID",
-          "img": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 309,
-          "w": 8,
-          "o": 50,
-          "inning": "Tamil Nadu Inning 1"
-        },
-        {
-          "r": 276,
-          "w": 5,
-          "o": 46.1,
-          "inning": "Vidarbha Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "a8725292-e04d-4d1a-ab5d-31ddb14bb058",
-      "name": "Jammu and Kashmir vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Jharkhand need 22 runs in 23 balls",
-      "venue": "KSCA Cricket (2) Ground, Alur",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T03:30:00",
-      "teams": [
-        "Jammu and Kashmir",
-        "Jharkhand"
-      ],
-      "teamInfo": [
-        {
-          "name": "Jammu and Kashmir",
-          "shortname": "JK",
-          "img": "https://g.cricapi.com/iapi/35-637897795101008676.png?w=48"
-        },
-        {
-          "name": "Jharkhand",
-          "shortname": "JHKD",
-          "img": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 249,
-          "w": 10,
-          "o": 48.5,
-          "inning": "jammu and kashmir Inning 1"
-        },
-        {
-          "r": 228,
-          "w": 6,
-          "o": 46.1,
-          "inning": "Jammu and Kashmir,Jharkhand Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "46c413ba-ddf9-4958-966f-7f43336f79dd",
-      "name": "Saurashtra vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Hyderabad won by 55 runs",
-      "venue": "KSCA Cricket (3) Ground, Alur",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T03:30:00",
-      "teams": [
-        "Saurashtra",
-        "Hyderabad"
-      ],
-      "teamInfo": [
-        {
-          "name": "Hyderabad",
-          "shortname": "HYD",
-          "img": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=48"
-        },
-        {
-          "name": "Saurashtra",
-          "shortname": "SAUR",
-          "img": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 335,
-          "w": 9,
-          "o": 50,
-          "inning": "Hyderabad Inning 1"
-        },
-        {
-          "r": 280,
-          "w": 7,
-          "o": 50,
-          "inning": "Saurashtra Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "7c7a0e31-2f14-4c04-a0ae-5e1fe2e3f5ea",
-      "name": "Maharashtra vs Delhi, Group C, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Delhi need 34 runs in 18 balls",
-      "venue": "Gujarat College Ground, Ahmedabad",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T03:30:00",
-      "teams": [
-        "Maharashtra",
-        "Delhi"
-      ],
-      "teamInfo": [
-        {
-          "name": "Delhi",
-          "shortname": "DEL",
-          "img": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=48"
-        },
-        {
-          "name": "Maharashtra",
-          "shortname": "MAH",
-          "img": "https://g.cricapi.com/iapi/45-637897797960178569.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 325,
-          "w": 9,
-          "o": 50,
-          "inning": "Maharashtra Inning 1"
-        },
-        {
-          "r": 292,
-          "w": 9,
-          "o": 47,
-          "inning": "Delhi Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "cf5a6718-e2e2-423d-bc41-e2536631247e",
-      "name": "Himachal Pradesh vs Goa, Group C, Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Himachal Pradesh need 39 runs in 30 balls",
-      "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T03:30:00",
-      "teams": [
-        "Himachal Pradesh",
-        "Goa"
-      ],
-      "teamInfo": [
-        {
-          "name": "Goa",
-          "shortname": "GOA",
-          "img": "https://g.cricapi.com/iapi/26-637897792202678375.png?w=48"
-        },
-        {
-          "name": "Himachal Pradesh",
-          "shortname": "HP",
-          "img": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 311,
-          "w": 4,
-          "o": 50,
-          "inning": "Goa Inning 1"
-        },
-        {
-          "r": 273,
-          "w": 5,
-          "o": 45,
-          "inning": "Himachal Pradesh Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -1550,6 +1235,141 @@
       "matchEnded": true
     },
     {
+      "id": "7189a757-cf2c-4a59-9b5a-e8e1e03228a6",
+      "name": "Haryana vs Mumbai, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Mumbai won by 6 runs",
+      "venue": "KSCA Cricket Ground, Alur",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T03:30:00",
+      "teams": [
+        "Haryana",
+        "Mumbai"
+      ],
+      "teamInfo": [
+        {
+          "name": "Haryana",
+          "shortname": "HAR",
+          "img": "https://g.cricapi.com/iapi/28-637897793655542496.png?w=48"
+        },
+        {
+          "name": "Mumbai",
+          "shortname": "MUM",
+          "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 307,
+          "w": 10,
+          "o": 49.5,
+          "inning": "mumbai Inning 1"
+        },
+        {
+          "r": 301,
+          "w": 10,
+          "o": 49.5,
+          "inning": "Haryana,Mumbai Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "f3e3e273-8731-4d21-a34c-5a45eed01596",
+      "name": "Gujarat vs Services, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Gujarat won by 169 runs",
+      "venue": "M. Chinnaswamy Stadium, Bengaluru",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T03:30:00",
+      "teams": [
+        "Gujarat",
+        "Services"
+      ],
+      "teamInfo": [
+        {
+          "name": "Gujarat",
+          "shortname": "GUJ",
+          "img": "https://g.cricapi.com/iapi/27-637897792592204662.png?w=48"
+        },
+        {
+          "name": "Services",
+          "shortname": "SER",
+          "img": "https://g.cricapi.com/iapi/80-637897803943638638.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 346,
+          "w": 7,
+          "o": 50,
+          "inning": "gujarat Inning 1"
+        },
+        {
+          "r": 177,
+          "w": 9,
+          "o": 50,
+          "inning": "Gujarat,Services Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "5e2b5c06-6138-4be7-adae-c6608d3b732e",
+      "name": "Tamil Nadu vs Vidarbha, Group A, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Vidarbha won by 5 wkts",
+      "venue": "Sanosara Cricket Ground B, Rajkot",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T03:30:00",
+      "teams": [
+        "Tamil Nadu",
+        "Vidarbha"
+      ],
+      "teamInfo": [
+        {
+          "name": "Tamil Nadu",
+          "shortname": "TN",
+          "img": "https://g.cricapi.com/iapi/87-637897804625426972.png?w=48"
+        },
+        {
+          "name": "Vidarbha",
+          "shortname": "VID",
+          "img": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 309,
+          "w": 8,
+          "o": 50,
+          "inning": "Tamil Nadu Inning 1"
+        },
+        {
+          "r": 313,
+          "w": 5,
+          "o": 48.4,
+          "inning": "Vidarbha Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
       "id": "8fdfe8dc-eb11-4733-80d6-f74f5f311413",
       "name": "Railways vs Bihar, Group A, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
@@ -1720,6 +1540,96 @@
           "w": 3,
           "o": 33.3,
           "inning": "Chhattisgarh Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "a8725292-e04d-4d1a-ab5d-31ddb14bb058",
+      "name": "Jammu and Kashmir vs Jharkhand, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Jharkhand won by 2 wkts",
+      "venue": "KSCA Cricket (2) Ground, Alur",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T03:30:00",
+      "teams": [
+        "Jammu and Kashmir",
+        "Jharkhand"
+      ],
+      "teamInfo": [
+        {
+          "name": "Jammu and Kashmir",
+          "shortname": "JK",
+          "img": "https://g.cricapi.com/iapi/35-637897795101008676.png?w=48"
+        },
+        {
+          "name": "Jharkhand",
+          "shortname": "JHKD",
+          "img": "https://g.cricapi.com/iapi/36-637897796049905291.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 249,
+          "w": 10,
+          "o": 48.5,
+          "inning": "jammu and kashmir Inning 1"
+        },
+        {
+          "r": 252,
+          "w": 8,
+          "o": 48.5,
+          "inning": "Jammu and Kashmir,Jharkhand Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "46c413ba-ddf9-4958-966f-7f43336f79dd",
+      "name": "Saurashtra vs Hyderabad, Group B, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Hyderabad won by 55 runs",
+      "venue": "KSCA Cricket (3) Ground, Alur",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T03:30:00",
+      "teams": [
+        "Saurashtra",
+        "Hyderabad"
+      ],
+      "teamInfo": [
+        {
+          "name": "Hyderabad",
+          "shortname": "HYD",
+          "img": "https://g.cricapi.com/iapi/30-637897794525321433.png?w=48"
+        },
+        {
+          "name": "Saurashtra",
+          "shortname": "SAUR",
+          "img": "https://g.cricapi.com/iapi/78-637897803602821716.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 335,
+          "w": 9,
+          "o": 50,
+          "inning": "Hyderabad Inning 1"
+        },
+        {
+          "r": 280,
+          "w": 7,
+          "o": 50,
+          "inning": "Saurashtra Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -1945,6 +1855,96 @@
           "w": 3,
           "o": 42.1,
           "inning": "Punjab,Rajasthan Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "7c7a0e31-2f14-4c04-a0ae-5e1fe2e3f5ea",
+      "name": "Maharashtra vs Delhi, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Maharashtra won by 27 runs",
+      "venue": "Gujarat College Ground, Ahmedabad",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T03:30:00",
+      "teams": [
+        "Maharashtra",
+        "Delhi"
+      ],
+      "teamInfo": [
+        {
+          "name": "Delhi",
+          "shortname": "DEL",
+          "img": "https://g.cricapi.com/iapi/19-637897791252425890.png?w=48"
+        },
+        {
+          "name": "Maharashtra",
+          "shortname": "MAH",
+          "img": "https://g.cricapi.com/iapi/45-637897797960178569.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 325,
+          "w": 9,
+          "o": 50,
+          "inning": "Maharashtra Inning 1"
+        },
+        {
+          "r": 298,
+          "w": 10,
+          "o": 47.5,
+          "inning": "Delhi Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "cf5a6718-e2e2-423d-bc41-e2536631247e",
+      "name": "Himachal Pradesh vs Goa, Group C, Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Goa won by 26 runs",
+      "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+      "date": "2026-12-29",
+      "dateTimeGMT": "2026-12-29T03:30:00",
+      "teams": [
+        "Himachal Pradesh",
+        "Goa"
+      ],
+      "teamInfo": [
+        {
+          "name": "Goa",
+          "shortname": "GOA",
+          "img": "https://g.cricapi.com/iapi/26-637897792202678375.png?w=48"
+        },
+        {
+          "name": "Himachal Pradesh",
+          "shortname": "HP",
+          "img": "https://g.cricapi.com/iapi/29-637897794090988497.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 311,
+          "w": 4,
+          "o": 50,
+          "inning": "Goa Inning 1"
+        },
+        {
+          "r": 285,
+          "w": 10,
+          "o": 48.4,
+          "inning": "Himachal Pradesh Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
