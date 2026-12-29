@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-29T04:30:37.652702+00:00",
+  "last_updated_utc": "2026-12-29T05:30:44.130058+00:00",
   "total_matches": 48,
   "info": {
-    "hitsToday": 24,
+    "hitsToday": 26,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 10,
+    "server": 7,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 244.0946,
+    "queryTime": 28.472,
     "s": 0,
-    "cache": 0
+    "cache": 1
   },
   "data": [
     {
@@ -176,9 +176,9 @@
       ],
       "score": [
         {
-          "r": 65,
+          "r": 105,
           "w": 1,
-          "o": 10,
+          "o": 17,
           "inning": "Tamil Nadu Inning 1"
         }
       ],
@@ -215,9 +215,9 @@
       ],
       "score": [
         {
-          "r": 75,
-          "w": 1,
-          "o": 11.3,
+          "r": 82,
+          "w": 2,
+          "o": 14.4,
           "inning": "Bihar Inning 1"
         }
       ],
@@ -254,9 +254,9 @@
       ],
       "score": [
         {
-          "r": 60,
-          "w": 2,
-          "o": 10.5,
+          "r": 87,
+          "w": 4,
+          "o": 16.4,
           "inning": "Baroda Inning 1"
         }
       ],
@@ -293,9 +293,9 @@
       ],
       "score": [
         {
-          "r": 43,
+          "r": 59,
           "w": 1,
-          "o": 11.1,
+          "o": 15,
           "inning": "Uttarakhand Inning 1"
         }
       ],
@@ -332,9 +332,9 @@
       ],
       "score": [
         {
-          "r": 32,
+          "r": 40,
           "w": 0,
-          "o": 9,
+          "o": 12.5,
           "inning": "Chandigarh Inning 1"
         }
       ],
@@ -371,9 +371,9 @@
       ],
       "score": [
         {
-          "r": 41,
+          "r": 45,
           "w": 1,
-          "o": 7.2,
+          "o": 9,
           "inning": "jammu and kashmir Inning 1"
         }
       ],
@@ -410,9 +410,9 @@
       ],
       "score": [
         {
-          "r": 51,
+          "r": 68,
           "w": 1,
-          "o": 8,
+          "o": 10,
           "inning": "Hyderabad Inning 1"
         }
       ],
@@ -449,9 +449,9 @@
       ],
       "score": [
         {
-          "r": 67,
-          "w": 1,
-          "o": 14,
+          "r": 91,
+          "w": 3,
+          "o": 21.3,
           "inning": "Kerala Inning 1"
         }
       ],
@@ -488,9 +488,9 @@
       ],
       "score": [
         {
-          "r": 52,
-          "w": 2,
-          "o": 11,
+          "r": 78,
+          "w": 3,
+          "o": 18.2,
           "inning": "Karnataka Inning 1"
         }
       ],
@@ -527,9 +527,9 @@
       ],
       "score": [
         {
-          "r": 107,
-          "w": 0,
-          "o": 11,
+          "r": 156,
+          "w": 1,
+          "o": 18,
           "inning": "Bengal Inning 1"
         }
       ],
@@ -566,9 +566,9 @@
       ],
       "score": [
         {
-          "r": 62,
+          "r": 109,
           "w": 2,
-          "o": 11,
+          "o": 18.3,
           "inning": "Tripura Inning 1"
         }
       ],
@@ -605,9 +605,9 @@
       ],
       "score": [
         {
-          "r": 57,
-          "w": 2,
-          "o": 13.2,
+          "r": 66,
+          "w": 3,
+          "o": 15,
           "inning": "punjab Inning 1"
         }
       ],
@@ -644,9 +644,9 @@
       ],
       "score": [
         {
-          "r": 40,
+          "r": 63,
           "w": 1,
-          "o": 10,
+          "o": 12.5,
           "inning": "Maharashtra Inning 1"
         }
       ],
@@ -683,9 +683,9 @@
       ],
       "score": [
         {
-          "r": 53,
+          "r": 67,
           "w": 1,
-          "o": 8.3,
+          "o": 11,
           "inning": "Goa Inning 1"
         }
       ],
