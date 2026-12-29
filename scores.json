@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-29T07:30:41.892508+00:00",
+  "last_updated_utc": "2026-12-29T08:30:38.712996+00:00",
   "total_matches": 47,
   "info": {
-    "hitsToday": 30,
+    "hitsToday": 32,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 19,
+    "server": 8,
     "offsetRows": 0,
     "totalRows": 17483,
-    "queryTime": 28.2053,
+    "queryTime": 212.1058,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
@@ -45,7 +45,7 @@
       "id": "7189a757-cf2c-4a59-9b5a-e8e1e03228a6",
       "name": "Haryana vs Mumbai, Group B, Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Mumbai opt to bat",
+      "status": "Innings Break",
       "venue": "KSCA Cricket Ground, Alur",
       "date": "2026-12-29",
       "dateTimeGMT": "2026-12-29T03:30:00",
@@ -67,9 +67,9 @@
       ],
       "score": [
         {
-          "r": 283,
-          "w": 6,
-          "o": 46,
+          "r": 307,
+          "w": 10,
+          "o": 49.5,
           "inning": "mumbai Inning 1"
         }
       ],
@@ -1889,7 +1889,7 @@
         }
       ],
       "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
-      "fantasyEnabled": false,
+      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
