@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-30T11:30:39.393769+00:00",
+  "last_updated_utc": "2026-12-30T12:30:40.952958+00:00",
   "total_matches": 43,
   "info": {
-    "hitsToday": 40,
+    "hitsToday": 42,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 20,
+    "server": 19,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 201.2678,
+    "queryTime": 29.8651,
     "s": 0,
-    "cache": 0
+    "cache": 1
   },
   "data": [
     {
@@ -107,7 +107,7 @@
       "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
       "fantasyEnabled": false,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": false,
       "matchEnded": false
     },
@@ -1858,7 +1858,7 @@
       "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     },
@@ -1903,7 +1903,7 @@
       "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
       "fantasyEnabled": true,
       "bbbEnabled": false,
-      "hasSquad": false,
+      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": true
     }
