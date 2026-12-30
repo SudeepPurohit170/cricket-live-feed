@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2026-12-30T09:30:40.450019+00:00",
+  "last_updated_utc": "2026-12-30T10:30:38.459142+00:00",
   "total_matches": 43,
   "info": {
-    "hitsToday": 36,
+    "hitsToday": 38,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 2,
+    "server": 15,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 28.9929,
+    "queryTime": 240.5025,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
@@ -75,45 +75,6 @@
       ],
       "series_id": "998d30cf-78b2-4b71-9ca0-c26357ca6fe5",
       "fantasyEnabled": false,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "269ae463-c6d4-4505-b8e5-d355540a4cdd",
-      "name": "Indonesia Women vs Philippines Women, 4th T20I, Philippines Women tour of Indonesia, 2026",
-      "matchType": "t20",
-      "status": "Philippines Women opt to bowl",
-      "venue": "Udayana Cricket Ground, Bali",
-      "date": "2026-12-30",
-      "dateTimeGMT": "2026-12-30T00:00:00",
-      "teams": [
-        "Indonesia Women",
-        "Philippines Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "Indonesia Women",
-          "shortname": "INA-W",
-          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
-        },
-        {
-          "name": "Philippines Women",
-          "shortname": "PHW",
-          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 68,
-          "w": 1,
-          "o": 10,
-          "inning": "Indonesia Women Inning 1"
-        }
-      ],
-      "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
-      "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
@@ -1853,6 +1814,51 @@
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "269ae463-c6d4-4505-b8e5-d355540a4cdd",
+      "name": "Indonesia Women vs Philippines Women, 4th T20I, Philippines Women tour of Indonesia, 2026",
+      "matchType": "t20",
+      "status": "Indonesia Women won by 38 runs (DLS method)",
+      "venue": "Udayana Cricket Ground, Bali",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T00:00:00",
+      "teams": [
+        "Indonesia Women",
+        "Philippines Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "Indonesia Women",
+          "shortname": "INA-W",
+          "img": "https://g.cricapi.com/iapi/2874-638040163945402807.webp?w=48"
+        },
+        {
+          "name": "Philippines Women",
+          "shortname": "PHW",
+          "img": "https://g.cricapi.com/iapi/70-637869112270788027.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 79,
+          "w": 1,
+          "o": 10.3,
+          "inning": "Indonesia Women Inning 1"
+        },
+        {
+          "r": 68,
+          "w": 8,
+          "o": 10,
+          "inning": "Philippines Women Inning 1"
+        }
+      ],
+      "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": false,
       "matchStarted": true,
       "matchEnded": true
     },
