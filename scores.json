@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2027-01-02T10:30:37.473955+00:00",
+  "last_updated_utc": "2027-01-02T11:30:56.204623+00:00",
   "total_matches": 45,
   "info": {
-    "hitsToday": 36,
+    "hitsToday": 38,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 18,
+    "server": 8,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 31.762,
+    "queryTime": 44.925,
     "s": 0,
     "cache": 1
   },
@@ -77,51 +77,6 @@
       "fantasyEnabled": false,
       "bbbEnabled": false,
       "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
-      "id": "7bc792e1-7299-4ec2-893a-e793581cb016",
-      "name": "Vidarbha vs Chhattisgarh, 1st Quarter-Final (A1 v C2), Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Vidarbha need 26 runs in 36 balls",
-      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
-      "date": "2027-01-02",
-      "dateTimeGMT": "2027-01-02T03:30:00",
-      "teams": [
-        "Vidarbha",
-        "Chhattisgarh"
-      ],
-      "teamInfo": [
-        {
-          "name": "Chhattisgarh",
-          "shortname": "CG",
-          "img": "https://g.cricapi.com/iapi/18-637897790441171438.png?w=48"
-        },
-        {
-          "name": "Vidarbha",
-          "shortname": "VID",
-          "img": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 260,
-          "w": 9,
-          "o": 50,
-          "inning": "Chhattisgarh Inning 1"
-        },
-        {
-          "r": 235,
-          "w": 2,
-          "o": 44,
-          "inning": "Vidarbha Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": true,
       "matchStarted": true,
       "matchEnded": false
     },
@@ -2000,6 +1955,51 @@
           "w": 4,
           "o": 41.5,
           "inning": "Mumbai Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "7bc792e1-7299-4ec2-893a-e793581cb016",
+      "name": "Vidarbha vs Chhattisgarh, 1st Quarter-Final (A1 v C2), Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Vidarbha won by 6 wkts",
+      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T03:30:00",
+      "teams": [
+        "Vidarbha",
+        "Chhattisgarh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chhattisgarh",
+          "shortname": "CG",
+          "img": "https://g.cricapi.com/iapi/18-637897790441171438.png?w=48"
+        },
+        {
+          "name": "Vidarbha",
+          "shortname": "VID",
+          "img": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 260,
+          "w": 9,
+          "o": 50,
+          "inning": "Chhattisgarh Inning 1"
+        },
+        {
+          "r": 263,
+          "w": 4,
+          "o": 48.3,
+          "inning": "Vidarbha Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
