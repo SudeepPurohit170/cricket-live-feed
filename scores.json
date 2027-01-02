@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2027-01-02T04:36:38.177853+00:00",
+  "last_updated_utc": "2027-01-02T05:30:35.128439+00:00",
   "total_matches": 45,
   "info": {
-    "hitsToday": 24,
+    "hitsToday": 26,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 14,
+    "server": 21,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 206.0018,
+    "queryTime": 255.8043,
     "s": 0,
     "cache": 0
   },
@@ -106,9 +106,9 @@
       ],
       "score": [
         {
-          "r": 112,
-          "w": 2,
-          "o": 22.3,
+          "r": 196,
+          "w": 4,
+          "o": 36,
           "inning": "Uttar Pradesh Inning 1"
         }
       ],
@@ -145,9 +145,9 @@
       ],
       "score": [
         {
-          "r": 90,
-          "w": 4,
-          "o": 18.2,
+          "r": 139,
+          "w": 5,
+          "o": 29.4,
           "inning": "Chhattisgarh Inning 1"
         }
       ],
