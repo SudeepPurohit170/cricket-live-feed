@@ -1,16 +1,16 @@
 {
   "status": "success",
-  "last_updated_utc": "2027-01-02T06:30:51.762554+00:00",
+  "last_updated_utc": "2027-01-02T07:30:34.000052+00:00",
   "total_matches": 45,
   "info": {
-    "hitsToday": 28,
+    "hitsToday": 30,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 24,
+    "server": 22,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 30.8248,
+    "queryTime": 32.261,
     "s": 0,
     "cache": 1
   },
@@ -84,7 +84,7 @@
       "id": "3a7a896f-17db-450d-8f87-e0c2e1ba0357",
       "name": "Mumbai vs Uttar Pradesh, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Mumbai opt to bowl",
+      "status": "Mumbai need 316 runs",
       "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram, Andhra Pradesh",
       "date": "2027-01-02",
       "dateTimeGMT": "2027-01-02T03:30:00",
@@ -106,10 +106,16 @@
       ],
       "score": [
         {
-          "r": 298,
-          "w": 7,
-          "o": 47.5,
+          "r": 327,
+          "w": 8,
+          "o": 50,
           "inning": "Uttar Pradesh Inning 1"
+        },
+        {
+          "r": 12,
+          "w": 0,
+          "o": 2.5,
+          "inning": "Mumbai Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
@@ -123,7 +129,7 @@
       "id": "7bc792e1-7299-4ec2-893a-e793581cb016",
       "name": "Vidarbha vs Chhattisgarh, 1st Quarter-Final (A1 v C2), Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Vidarbha opt to bowl",
+      "status": "Vidarbha need 260 runs",
       "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
       "date": "2027-01-02",
       "dateTimeGMT": "2027-01-02T03:30:00",
@@ -145,10 +151,16 @@
       ],
       "score": [
         {
-          "r": 241,
+          "r": 260,
           "w": 9,
-          "o": 46.3,
+          "o": 50,
           "inning": "Chhattisgarh Inning 1"
+        },
+        {
+          "r": 1,
+          "w": 1,
+          "o": 1.5,
+          "inning": "Vidarbha Inning 1"
         }
       ],
       "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
