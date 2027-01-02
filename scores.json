@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2027-01-02T07:30:34.000052+00:00",
+  "last_updated_utc": "2027-01-02T08:30:50.335301+00:00",
   "total_matches": 45,
   "info": {
-    "hitsToday": 30,
+    "hitsToday": 32,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 22,
+    "server": 21,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 32.261,
+    "queryTime": 220.6429,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
@@ -84,7 +84,7 @@
       "id": "3a7a896f-17db-450d-8f87-e0c2e1ba0357",
       "name": "Mumbai vs Uttar Pradesh, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Mumbai need 316 runs",
+      "status": "Mumbai need 201 runs",
       "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram, Andhra Pradesh",
       "date": "2027-01-02",
       "dateTimeGMT": "2027-01-02T03:30:00",
@@ -112,9 +112,9 @@
           "inning": "Uttar Pradesh Inning 1"
         },
         {
-          "r": 12,
-          "w": 0,
-          "o": 2.5,
+          "r": 127,
+          "w": 1,
+          "o": 16,
           "inning": "Mumbai Inning 1"
         }
       ],
@@ -129,7 +129,7 @@
       "id": "7bc792e1-7299-4ec2-893a-e793581cb016",
       "name": "Vidarbha vs Chhattisgarh, 1st Quarter-Final (A1 v C2), Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Vidarbha need 260 runs",
+      "status": "Vidarbha need 179 runs",
       "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
       "date": "2027-01-02",
       "dateTimeGMT": "2027-01-02T03:30:00",
@@ -157,9 +157,9 @@
           "inning": "Chhattisgarh Inning 1"
         },
         {
-          "r": 1,
+          "r": 82,
           "w": 1,
-          "o": 1.5,
+          "o": 18.2,
           "inning": "Vidarbha Inning 1"
         }
       ],
