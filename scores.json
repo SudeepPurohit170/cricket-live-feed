@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2027-01-02T09:30:48.958195+00:00",
+  "last_updated_utc": "2027-01-02T10:30:37.473955+00:00",
   "total_matches": 45,
   "info": {
-    "hitsToday": 34,
+    "hitsToday": 36,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 9,
+    "server": 18,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 236.8553,
+    "queryTime": 31.762,
     "s": 0,
-    "cache": 0
+    "cache": 1
   },
   "data": [
     {
@@ -81,55 +81,10 @@
       "matchEnded": false
     },
     {
-      "id": "3a7a896f-17db-450d-8f87-e0c2e1ba0357",
-      "name": "Mumbai vs Uttar Pradesh, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27",
-      "matchType": "odi",
-      "status": "Mumbai need 102 runs",
-      "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram, Andhra Pradesh",
-      "date": "2027-01-02",
-      "dateTimeGMT": "2027-01-02T03:30:00",
-      "teams": [
-        "Mumbai",
-        "Uttar Pradesh"
-      ],
-      "teamInfo": [
-        {
-          "name": "Mumbai",
-          "shortname": "MUM",
-          "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
-        },
-        {
-          "name": "Uttar Pradesh",
-          "shortname": "UP",
-          "img": "https://g.cricapi.com/iapi/94-637897806676935322.png?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 327,
-          "w": 8,
-          "o": 50,
-          "inning": "Uttar Pradesh Inning 1"
-        },
-        {
-          "r": 226,
-          "w": 2,
-          "o": 30.5,
-          "inning": "Mumbai Inning 1"
-        }
-      ],
-      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": true,
-      "matchStarted": true,
-      "matchEnded": false
-    },
-    {
       "id": "7bc792e1-7299-4ec2-893a-e793581cb016",
       "name": "Vidarbha vs Chhattisgarh, 1st Quarter-Final (A1 v C2), Vijay Hazare Trophy Elite 2026-27",
       "matchType": "odi",
-      "status": "Vidarbha need 77 runs",
+      "status": "Vidarbha need 26 runs in 36 balls",
       "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
       "date": "2027-01-02",
       "dateTimeGMT": "2027-01-02T03:30:00",
@@ -157,9 +112,9 @@
           "inning": "Chhattisgarh Inning 1"
         },
         {
-          "r": 184,
-          "w": 1,
-          "o": 33,
+          "r": 235,
+          "w": 2,
+          "o": 44,
           "inning": "Vidarbha Inning 1"
         }
       ],
@@ -2003,6 +1958,51 @@
         }
       ],
       "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "3a7a896f-17db-450d-8f87-e0c2e1ba0357",
+      "name": "Mumbai vs Uttar Pradesh, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Mumbai won by 6 wkts",
+      "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram, Andhra Pradesh",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T03:30:00",
+      "teams": [
+        "Mumbai",
+        "Uttar Pradesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Mumbai",
+          "shortname": "MUM",
+          "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
+        },
+        {
+          "name": "Uttar Pradesh",
+          "shortname": "UP",
+          "img": "https://g.cricapi.com/iapi/94-637897806676935322.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 327,
+          "w": 8,
+          "o": 50,
+          "inning": "Uttar Pradesh Inning 1"
+        },
+        {
+          "r": 330,
+          "w": 4,
+          "o": 41.5,
+          "inning": "Mumbai Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
