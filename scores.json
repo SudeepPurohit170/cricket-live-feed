@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2027-01-02T18:30:35.554943+00:00",
-  "total_matches": 26,
+  "last_updated_utc": "2027-01-02T19:30:34.834717+00:00",
+  "total_matches": 39,
   "info": {
-    "hitsToday": 56,
+    "hitsToday": 2,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 8,
+    "server": 18,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 34.3243,
+    "queryTime": 211.4519,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
@@ -1112,6 +1112,274 @@
       "matchEnded": true
     },
     {
+      "id": "6442870e-580e-4a15-98d3-436b827cdfb6",
+      "name": "Canterbury vs Auckland, 4th Match, Super Smash 2026-27",
+      "matchType": "t20",
+      "status": "Canterbury won by 6 wkts",
+      "venue": "Hagley Oval, Christchurch",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T02:45:00",
+      "teams": [
+        "Canterbury",
+        "Auckland"
+      ],
+      "teamInfo": [
+        {
+          "name": "Auckland",
+          "shortname": "AKL",
+          "img": "https://g.cricapi.com/iapi/5-637993557414710285.webp?w=48"
+        },
+        {
+          "name": "Canterbury",
+          "shortname": "CAN",
+          "img": "https://g.cricapi.com/iapi/15-637993523929449827.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 188,
+          "w": 7,
+          "o": 20,
+          "inning": "auckland Inning 1"
+        },
+        {
+          "r": 189,
+          "w": 4,
+          "o": 19,
+          "inning": "Canterbury,Auckland Inning 1"
+        }
+      ],
+      "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "42abd3c8-293e-43ae-8d46-71e87c24f716",
+      "name": "Otago vs Wellington, 5th Match, Super Smash 2026-27",
+      "matchType": "t20",
+      "status": "Wellington won by 5 wkts",
+      "venue": "Molyneux Park, Alexandra",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T03:20:00",
+      "teams": [
+        "Otago",
+        "Wellington"
+      ],
+      "teamInfo": [
+        {
+          "name": "Otago",
+          "shortname": "OTG",
+          "img": "https://g.cricapi.com/iapi/65-637992667637799448.webp?w=48"
+        },
+        {
+          "name": "Wellington",
+          "shortname": "WEL",
+          "img": "https://g.cricapi.com/iapi/99-637987556014883021.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 156,
+          "w": 9,
+          "o": 20,
+          "inning": "otago Inning 1"
+        },
+        {
+          "r": 158,
+          "w": 5,
+          "o": 18.1,
+          "inning": "Otago,Wellington Inning 1"
+        }
+      ],
+      "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "b2eca799-7ebd-4f73-93f2-2e7b8a735b9f",
+      "name": "Northern Districts vs Central Stags, 6th Match, Super Smash 2026-27",
+      "matchType": "t20",
+      "status": "Central Stags won by 64 runs",
+      "venue": "Seddon Park, Hamilton",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T04:45:00",
+      "teams": [
+        "Northern Districts",
+        "Central Stags"
+      ],
+      "teamInfo": [
+        {
+          "name": "Central Stags",
+          "shortname": "CS",
+          "img": "https://g.cricapi.com/iapi/133-637957472586275153.webp?w=48"
+        },
+        {
+          "name": "Northern Districts",
+          "shortname": "ND",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 224,
+          "w": 2,
+          "o": 20,
+          "inning": "Central Stags Inning 1"
+        },
+        {
+          "r": 160,
+          "w": 10,
+          "o": 16.1,
+          "inning": "Northern Districts Inning 1"
+        }
+      ],
+      "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "b18be571-6c89-4d5c-9a60-f460f3e4a2cf",
+      "name": "Perth Scorchers vs Sydney Thunder, 17th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Sydney Thunder won by 83 runs",
+      "venue": "Perth Stadium, Perth",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T08:15:00",
+      "teams": [
+        "Perth Scorchers",
+        "Sydney Thunder"
+      ],
+      "teamInfo": [
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 195,
+          "w": 7,
+          "o": 20,
+          "inning": "sydney thunder Inning 1"
+        },
+        {
+          "r": 112,
+          "w": 10,
+          "o": 16.4,
+          "inning": "Perth Scorchers,Sydney Thunder Inning 1"
+        }
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "5b46aca1-5a7a-4271-9bd8-33133556e0f8",
+      "name": "Rajasthani Yodhas vs Gujarat Badgers, Final, Indian Softball Cricket League 2026",
+      "matchType": "t20",
+      "status": "Rajasthani Yodhas won by 22 runs",
+      "venue": "Acharya Stadium, Bengaluru",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T13:30:00",
+      "teams": [
+        "Rajasthani Yodhas",
+        "Gujarat Badgers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Gujarat Badgers",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+          "name": "Rajasthani Yodhas",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 99,
+          "w": 6,
+          "o": 9,
+          "inning": "rajasthani yodhas Inning 1"
+        },
+        {
+          "r": 77,
+          "w": 5,
+          "o": 9,
+          "inning": "Rajasthani Yodhas,Gujarat Badgers Inning 1"
+        }
+      ],
+      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "4ac4194e-ebeb-415b-b740-56163a0f6f21",
+      "name": "South Africa Women vs India Women, 3rd T20I, India Women tour of South Africa, 2026",
+      "matchType": "t20",
+      "status": "South Africa Women won by 7 wkts",
+      "venue": "Senwes Park, Potchefstroom",
+      "date": "2026-12-30",
+      "dateTimeGMT": "2026-12-30T16:00:00",
+      "teams": [
+        "South Africa Women",
+        "India Women"
+      ],
+      "teamInfo": [
+        {
+          "name": "India Women",
+          "shortname": "INDW",
+          "img": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48"
+        },
+        {
+          "name": "South Africa Women",
+          "shortname": "RSAW",
+          "img": "https://g.cricapi.com/iapi/83-637877067733114809.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 134,
+          "w": 7,
+          "o": 20,
+          "inning": "India Women Inning 1"
+        },
+        {
+          "r": 136,
+          "w": 3,
+          "o": 17.2,
+          "inning": "South Africa Women Inning 1"
+        }
+      ],
+      "series_id": "6a3b3216-1fe2-4263-9345-5a25f2dde7fb",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
       "id": "3422b63c-c85f-4a73-81c3-b387940fbd29",
       "name": "Indonesia Women vs Philippines Women, 5th T20I, Philippines Women tour of Indonesia, 2026",
       "matchType": "t20",
@@ -1150,6 +1418,321 @@
         }
       ],
       "series_id": "4a77803e-524a-415f-b2e5-b8e46756126e",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "880a7f9c-6325-41c3-ad82-24244526a560",
+      "name": "Adelaide Strikers vs Melbourne Stars, 18th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Adelaide Strikers won by 64 runs",
+      "venue": "Adelaide Oval, Adelaide",
+      "date": "2026-12-31",
+      "dateTimeGMT": "2026-12-31T08:15:00",
+      "teams": [
+        "Adelaide Strikers",
+        "Melbourne Stars"
+      ],
+      "teamInfo": [
+        {
+          "name": "Adelaide Strikers",
+          "shortname": "ADS",
+          "img": "https://g.cricapi.com/iapi/105-637959255724791425.webp?w=48"
+        },
+        {
+          "name": "Melbourne Stars",
+          "shortname": "MLS",
+          "img": "https://g.cricapi.com/iapi/222-637940201967897016.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 167,
+          "w": 5,
+          "o": 20,
+          "inning": "Adelaide Strikers Inning 1"
+        },
+        {
+          "r": 103,
+          "w": 10,
+          "o": 17.4,
+          "inning": "Melbourne Stars Inning 1"
+        }
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "9bede5f8-1d51-43bd-ab8d-a2029a9b5a8c",
+      "name": "Melbourne Renegades vs Sydney Sixers, 19th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Sydney Sixers won by 1 run",
+      "venue": "Melbourne Cricket Ground, Melbourne",
+      "date": "2027-01-01",
+      "dateTimeGMT": "2027-01-01T05:00:00",
+      "teams": [
+        "Melbourne Renegades",
+        "Sydney Sixers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Melbourne Renegades",
+          "shortname": "MLR",
+          "img": "https://g.cricapi.com/iapi/221-637940203193119640.webp?w=48"
+        },
+        {
+          "name": "Sydney Sixers",
+          "shortname": "SYS",
+          "img": "https://g.cricapi.com/iapi/282-637935045702671726.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 164,
+          "w": 5,
+          "o": 20,
+          "inning": "sydney sixers Inning 1"
+        },
+        {
+          "r": 163,
+          "w": 9,
+          "o": 20,
+          "inning": "Melbourne Renegades,Sydney Sixers Inning 1"
+        }
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "3372d83a-023e-4723-8b46-6978778cbe5d",
+      "name": "Brisbane Heat vs Hobart Hurricanes, 20th Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Brisbane Heat won by 8 wkts",
+      "venue": "The Gabba, Brisbane",
+      "date": "2027-01-01",
+      "dateTimeGMT": "2027-01-01T08:15:00",
+      "teams": [
+        "Brisbane Heat",
+        "Hobart Hurricanes"
+      ],
+      "teamInfo": [
+        {
+          "name": "Brisbane Heat",
+          "shortname": "BRH",
+          "img": "https://g.cricapi.com/iapi/128-637957474274254899.webp?w=48"
+        },
+        {
+          "name": "Hobart Hurricanes",
+          "shortname": "HBH",
+          "img": "https://g.cricapi.com/iapi/178-637945148636541193.webp?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 155,
+          "w": 7,
+          "o": 20,
+          "inning": "Hobart Hurricanes Inning 1"
+        },
+        {
+          "r": 159,
+          "w": 2,
+          "o": 17.4,
+          "inning": "Brisbane Heat Inning 1"
+        }
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "3da63874-b9fd-483d-8117-57c628567677",
+      "name": "Northern Districts vs Auckland, 8th Match, Super Smash 2026-27",
+      "matchType": "t20",
+      "status": "Auckland won by 40 runs",
+      "venue": "Seddon Park, Hamilton",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T02:45:00",
+      "teams": [
+        "Northern Districts",
+        "Auckland"
+      ],
+      "teamInfo": [
+        {
+          "name": "Auckland",
+          "shortname": "AKL",
+          "img": "https://g.cricapi.com/iapi/5-637993557414710285.webp?w=48"
+        },
+        {
+          "name": "Northern Districts",
+          "shortname": "ND",
+          "img": "https://h.cricapi.com/img/icon512.png"
+        }
+      ],
+      "score": [
+        {
+          "r": 224,
+          "w": 7,
+          "o": 20,
+          "inning": "Auckland Inning 1"
+        },
+        {
+          "r": 184,
+          "w": 6,
+          "o": 20,
+          "inning": "Northern Districts Inning 1"
+        }
+      ],
+      "series_id": "f55cb152-7e06-4640-b4d6-abf7af1b7bba",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "3a7a896f-17db-450d-8f87-e0c2e1ba0357",
+      "name": "Mumbai vs Uttar Pradesh, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Mumbai won by 6 wkts",
+      "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram, Andhra Pradesh",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T03:30:00",
+      "teams": [
+        "Mumbai",
+        "Uttar Pradesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Mumbai",
+          "shortname": "MUM",
+          "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
+        },
+        {
+          "name": "Uttar Pradesh",
+          "shortname": "UP",
+          "img": "https://g.cricapi.com/iapi/94-637897806676935322.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 327,
+          "w": 8,
+          "o": 50,
+          "inning": "Uttar Pradesh Inning 1"
+        },
+        {
+          "r": 330,
+          "w": 4,
+          "o": 41.5,
+          "inning": "Mumbai Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "7bc792e1-7299-4ec2-893a-e793581cb016",
+      "name": "Vidarbha vs Chhattisgarh, 1st Quarter-Final (A1 v C2), Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Vidarbha won by 6 wkts",
+      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T03:30:00",
+      "teams": [
+        "Vidarbha",
+        "Chhattisgarh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chhattisgarh",
+          "shortname": "CG",
+          "img": "https://g.cricapi.com/iapi/18-637897790441171438.png?w=48"
+        },
+        {
+          "name": "Vidarbha",
+          "shortname": "VID",
+          "img": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 260,
+          "w": 9,
+          "o": 50,
+          "inning": "Chhattisgarh Inning 1"
+        },
+        {
+          "r": 263,
+          "w": 4,
+          "o": 48.3,
+          "inning": "Vidarbha Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": true,
+      "matchEnded": true
+    },
+    {
+      "id": "17657884-8b49-4ea8-8f2e-5753451451ff",
+      "name": "Sydney Thunder vs Perth Scorchers, 21st Match, Big Bash League 2026-27",
+      "matchType": "t20",
+      "status": "Sydney Thunder won by 88 runs",
+      "venue": "Sydney Showground Stadium, Sydney",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T08:15:00",
+      "teams": [
+        "Sydney Thunder",
+        "Perth Scorchers"
+      ],
+      "teamInfo": [
+        {
+          "name": "Perth Scorchers",
+          "shortname": "PRS",
+          "img": "https://g.cricapi.com/iapi/242-637939328672409529.webp?w=48"
+        },
+        {
+          "name": "Sydney Thunder",
+          "shortname": "SYT",
+          "img": "https://g.cricapi.com/iapi/283-637935045529865505.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 160,
+          "w": 8,
+          "o": 20,
+          "inning": "sydney thunder Inning 1"
+        },
+        {
+          "r": 72,
+          "w": 10,
+          "o": 13,
+          "inning": "Sydney Thunder,Perth Scorchers Inning 1"
+        }
+      ],
+      "series_id": "c6ae878d-fcb7-4342-a7d7-a65ee3fe3de2",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
