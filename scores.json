@@ -1,18 +1,18 @@
 {
   "status": "success",
-  "last_updated_utc": "2027-01-02T02:30:32.088697+00:00",
+  "last_updated_utc": "2027-01-02T03:30:34.986570+00:00",
   "total_matches": 45,
   "info": {
-    "hitsToday": 18,
+    "hitsToday": 20,
     "hitsUsed": 1,
     "hitsLimit": 100,
     "credits": 0,
-    "server": 15,
+    "server": 20,
     "offsetRows": 0,
     "totalRows": 17489,
-    "queryTime": 59.7158,
+    "queryTime": 204.4696,
     "s": 0,
-    "cache": 1
+    "cache": 0
   },
   "data": [
     {
@@ -78,6 +78,84 @@
       "bbbEnabled": false,
       "hasSquad": false,
       "matchStarted": true,
+      "matchEnded": false
+    },
+    {
+      "id": "3a7a896f-17db-450d-8f87-e0c2e1ba0357",
+      "name": "Mumbai vs Uttar Pradesh, 2nd Quarter-Final (B1 v D2), Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Mumbai opt to bowl",
+      "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram, Andhra Pradesh",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T03:30:00",
+      "teams": [
+        "Mumbai",
+        "Uttar Pradesh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Mumbai",
+          "shortname": "MUM",
+          "img": "https://g.cricapi.com/iapi/51-637897800490404099.png?w=48"
+        },
+        {
+          "name": "Uttar Pradesh",
+          "shortname": "UP",
+          "img": "https://g.cricapi.com/iapi/94-637897806676935322.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 23,
+          "w": 1,
+          "o": 5.1,
+          "inning": "Uttar Pradesh Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": false,
+      "matchEnded": false
+    },
+    {
+      "id": "7bc792e1-7299-4ec2-893a-e793581cb016",
+      "name": "Vidarbha vs Chhattisgarh, 1st Quarter-Final (A1 v C2), Vijay Hazare Trophy Elite 2026-27",
+      "matchType": "odi",
+      "status": "Vidarbha opt to bowl",
+      "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam",
+      "date": "2027-01-02",
+      "dateTimeGMT": "2027-01-02T03:30:00",
+      "teams": [
+        "Vidarbha",
+        "Chhattisgarh"
+      ],
+      "teamInfo": [
+        {
+          "name": "Chhattisgarh",
+          "shortname": "CG",
+          "img": "https://g.cricapi.com/iapi/18-637897790441171438.png?w=48"
+        },
+        {
+          "name": "Vidarbha",
+          "shortname": "VID",
+          "img": "https://g.cricapi.com/iapi/97-637897807024164117.png?w=48"
+        }
+      ],
+      "score": [
+        {
+          "r": 18,
+          "w": 0,
+          "o": 5,
+          "inning": "Chhattisgarh Inning 1"
+        }
+      ],
+      "series_id": "b93ffb2e-968b-4940-bd81-969b2e650678",
+      "fantasyEnabled": true,
+      "bbbEnabled": false,
+      "hasSquad": true,
+      "matchStarted": false,
       "matchEnded": false
     },
     {
@@ -1742,49 +1820,6 @@
       "matchEnded": true
     },
     {
-      "id": "b5a9d89a-e24a-4b46-9b06-4784fa9fbd81",
-      "name": "Maharashtra Super Strikers vs Gujarat Badgers, Semi Final 2 (Q2 v Q3), Indian Softball Cricket League 2026",
-      "matchType": "t20",
-      "status": "Gujarat Badgers won by 4 wkts",
-      "venue": "Acharya Stadium, Bengaluru",
-      "date": "2026-12-29",
-      "dateTimeGMT": "2026-12-29T13:30:00",
-      "teams": [
-        "Maharashtra Super Strikers",
-        "Gujarat Badgers"
-      ],
-      "teamInfo": [
-        {
-          "name": "Gujarat Badgers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        },
-        {
-          "name": "Maharashtra Super Strikers",
-          "img": "https://h.cricapi.com/img/icon512.png"
-        }
-      ],
-      "score": [
-        {
-          "r": 98,
-          "w": 10,
-          "o": 9,
-          "inning": "Maharashtra Super Strikers Inning 1"
-        },
-        {
-          "r": 99,
-          "w": 6,
-          "o": 9,
-          "inning": "Gujarat Badgers Inning 1"
-        }
-      ],
-      "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": false,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
       "id": "269ae463-c6d4-4505-b8e5-d355540a4cdd",
       "name": "Indonesia Women vs Philippines Women, 4th T20I, Philippines Women tour of Indonesia, 2026",
       "matchType": "t20",
@@ -1911,51 +1946,6 @@
         }
       ],
       "series_id": "3ad43395-1335-4e03-8174-c50d35aed600",
-      "fantasyEnabled": true,
-      "bbbEnabled": false,
-      "hasSquad": true,
-      "matchStarted": true,
-      "matchEnded": true
-    },
-    {
-      "id": "4ac4194e-ebeb-415b-b740-56163a0f6f21",
-      "name": "South Africa Women vs India Women, 3rd T20I, India Women tour of South Africa, 2026",
-      "matchType": "t20",
-      "status": "South Africa Women won by 7 wkts",
-      "venue": "Senwes Park, Potchefstroom",
-      "date": "2026-12-30",
-      "dateTimeGMT": "2026-12-30T16:00:00",
-      "teams": [
-        "South Africa Women",
-        "India Women"
-      ],
-      "teamInfo": [
-        {
-          "name": "India Women",
-          "shortname": "INDW",
-          "img": "https://g.cricapi.com/iapi/32-637877061328728555.webp?w=48"
-        },
-        {
-          "name": "South Africa Women",
-          "shortname": "RSAW",
-          "img": "https://g.cricapi.com/iapi/83-637877067733114809.webp?w=48"
-        }
-      ],
-      "score": [
-        {
-          "r": 134,
-          "w": 7,
-          "o": 20,
-          "inning": "India Women Inning 1"
-        },
-        {
-          "r": 136,
-          "w": 3,
-          "o": 17.2,
-          "inning": "South Africa Women Inning 1"
-        }
-      ],
-      "series_id": "6a3b3216-1fe2-4263-9345-5a25f2dde7fb",
       "fantasyEnabled": true,
       "bbbEnabled": false,
       "hasSquad": true,
